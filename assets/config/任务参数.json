@@ -1,0 +1,22 @@
+{
+  "title": "工作日 AI 热点日报",
+  "timezone": "Asia/Shanghai",
+  "weekdays": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "time": "18:00:00",
+  "rrule": "FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=18;BYMINUTE=0;BYSECOND=0",
+  "start_rule": "前一工作日18:00（exclusive）",
+  "end_rule": "本工作日18:00（inclusive）",
+  "workspace": "插件落地的工作区根目录",
+  "preset": "standard",
+  "scheduled_instruction_file": "prompts/00_定时任务执行指令.md",
+  "output_path_pattern": "output/AI热点日报_YYYYMMDD.html",
+  "front_visible_events_typical": "10–20（重大日可更多）",
+  "source_sheet_count": 33,
+  "pdf_auto_export": false
+}

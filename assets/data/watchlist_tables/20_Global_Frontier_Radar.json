@@ -1,0 +1,166 @@
+{
+ "sheet_name": "Global Frontier Radar",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "优先级",
+    "主体",
+    "别名/产品",
+    "每日必检",
+    "重点动作",
+    "推荐开放查询",
+    "进入前台规则",
+    "备注"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "Core P0",
+    "OpenAI",
+    "ChatGPT; GPT; o-series; Codex",
+    "是",
+    "模型/产品/API/价格/芯片/安全/企业/合作",
+    "OpenAI latest model product API pricing chip safety enterprise",
+    "固定进入顶部总览；高价值事件进入“大模型与AI行业热点”正文",
+    "一级核心；重大事件优先官方+权威媒体"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "Core P0",
+    "Anthropic",
+    "Claude; Claude Code; Cowork",
+    "是",
+    "模型/产品/Agent/Coding/价格/安全/企业",
+    "Anthropic Claude latest model product pricing safety enterprise",
+    "固定进入顶部总览；高价值事件进入“大模型与AI行业热点”正文",
+    "一级核心；官方/安全研究原文优先"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "Core P0",
+    "Google DeepMind / Gemini",
+    "Gemini; Google AI; Vertex AI",
+    "是",
+    "模型/多模态/Agent/企业/TPU/价格",
+    "Google Gemini DeepMind latest model enterprise TPU API pricing",
+    "固定进入顶部总览；高价值事件进入“大模型与AI行业热点”正文",
+    "一级核心；Google/DeepMind/Gemini官方原文优先"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "P0",
+    "Meta AI",
+    "Llama; Meta AI; AI agent",
+    "是",
+    "模型/开源/Agent/产品/资本投入",
+    "Meta AI Llama latest model agent open source AI",
+    "同上"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "P0",
+    "xAI",
+    "Grok; xAI",
+    "是",
+    "模型/产品/API/算力/融资",
+    "xAI Grok latest model API compute funding",
+    "同上"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "P0",
+    "NVIDIA",
+    "Blackwell; Rubin; CUDA; DGX",
+    "是",
+    "GPU/推理/财报/供给/生态/出口",
+    "NVIDIA AI latest earnings Rubin Blackwell inference GPU",
+    "高价值Infra/财报/供给事件可进入行业热点",
+    "需与大模型产业直接相关"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "P1",
+    "Microsoft AI / Azure",
+    "Azure AI; Copilot; MAI",
+    "是",
+    "模型接入/云/企业/合作/产品",
+    "Microsoft Azure AI Copilot latest model enterprise partnership",
+    "条件进入行业热点"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "P1",
+    "Amazon / AWS",
+    "Bedrock; Trainium; Nova",
+    "是",
+    "模型/云/芯片/企业部署",
+    "AWS Bedrock Trainium Nova latest AI",
+    "条件进入行业热点"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "P1",
+    "Hugging Face",
+    "HF; Transformers",
+    "是",
+    "平台/模型生态/M&A/安全",
+    "Hugging Face latest acquisition funding platform security models",
+    "重大平台生态事件进入行业热点"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "P1",
+    "Mistral AI",
+    "Mistral; Le Chat",
+    "是",
+    "模型/开源/企业/融资",
+    "Mistral AI latest model open source enterprise funding",
+    "条件进入行业热点"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "P1",
+    "Stability AI",
+    "Stable Diffusion; Stable Audio",
+    "是",
+    "生成模型/融资/版权/产品",
+    "Stability AI latest funding model audio image licensing",
+    "重大模型/资本/版权事件进入行业热点"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "P1",
+    "Perplexity",
+    "Perplexity AI; Comet",
+    "是",
+    "产品/Agent/搜索/融资/合作",
+    "Perplexity latest AI product agent funding partnership",
+    "条件进入行业热点"
+   ]
+  }
+ ]
+}

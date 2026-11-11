@@ -1,0 +1,467 @@
+{
+ "sheet_name": "Keyword Query Pack",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "模块",
+    "中文关键词/组合",
+    "英文关键词/组合",
+    "对象范围",
+    "用途",
+    "验证要求"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "行业主线",
+    "大语言模型; 基础大模型; AI Infra; Vibe Coding; Coding Agent; AI Agent; 推理; 算力; GPU; 数据中心",
+    "LLM; foundation model; AI infra; vibe coding; coding agent; agentic AI; inference; GPU; data center",
+    "全行业",
+    "热点发现",
+    "重大事件需S/A源确认"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "政策监管",
+    "大模型政策; AI监管; 算法备案; 数据合规; 出口管制; 算力政策",
+    "AI regulation; AI policy; model regulation; data governance; export control; chip restriction",
+    "全行业",
+    "政策",
+    "优先政府/监管原文"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "融资资本",
+    "大模型企业融资; AI融资; 并购; 上市; 招股书; 估值",
+    "AI funding; financing; acquisition; merger; IPO; valuation",
+    "公司",
+    "资本动态",
+    "公司公告+权威财经媒体"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "产品模型",
+    "发布; 上线; 升级; API; 开源; benchmark; 榜单",
+    "launch; release; update; API; open source; benchmark; leaderboard",
+    "公司/模型",
+    "产品/模型",
+    "官方源优先"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "商业合作",
+    "合作; 客户; 订单; 中标; 合同; 战略合作; 采购",
+    "partnership; customer; contract; deal; procurement; deployment",
+    "重点公司/竞对",
+    "商业情报",
+    "至少一个可核实来源"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "价格竞争",
+    "降价; 涨价; 免费; 调价; 套餐; token价格; GPU价格",
+    "price cut; price increase; free tier; pricing; token price; GPU price",
+    "模型/API/Infra",
+    "竞对价格",
+    "官方价格页或公告"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "故障事故",
+    "宕机; 故障; 无法访问; 服务异常; 延迟; 数据泄露; 漏洞",
+    "outage; downtime; service disruption; latency spike; data breach; vulnerability; incident",
+    "重点公司/Infra",
+    "负面/风险",
+    "官方状态页+用户反馈交叉"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "法律监管负面",
+    "诉讼; 调查; 处罚; 监管; 举报; 侵权; 版权",
+    "lawsuit; investigation; fine; regulator; complaint; infringement; copyright",
+    "重点公司",
+    "负面",
+    "权威媒体/监管/法院信息"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "人事组织",
+    "离职; 裁员; 挖人; 跳槽; 调整; 内部信; 高管变动",
+    "departure; resignation; layoffs; hiring; poach; reorg; internal memo; executive change",
+    "公司/人物",
+    "暗线/组织",
+    "官方/权威媒体/多源确认"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "学术争议",
+    "抄袭; 撤稿; 数据造假; benchmark造假; 复现失败; 数据泄漏; 榜单争议",
+    "plagiarism; retraction; fabricated data; benchmark gaming; reproducibility; data contamination; leaderboard manipulation",
+    "研究机构/模型",
+    "科研负面",
+    "论文/作者/会议/权威媒体交叉"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "产品口碑",
+    "难用; 变差; 崩了; 退款; 投诉; 价格贵; 限流",
+    "broken; worse; refund; complaint; expensive; rate limit; degraded",
+    "产品/平台",
+    "用户热点",
+    "只能做热点信号，不能直接确认为事实"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "灰色情报",
+    "传闻; 据说; 爆料; 网传; 消息人士; 内部; 小道消息; 截图",
+    "rumor; reportedly; sources say; in talks; considering; exploring; leaked; anonymous; internal memo",
+    "公司/人物",
+    "八卦/暗线",
+    "默认unverified，主动找第二来源"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "热度异常",
+    "突然爆火; 刷屏; 热搜; 大量讨论; 集中质疑",
+    "viral; trending; backlash; surge in mentions; widespread criticism",
+    "全行业",
+    "热点升温",
+    "记录来源数、社媒/媒体分布"
+   ]
+  },
+  {
+   "excel_row": 15,
+   "cells": [
+    "国内头部AI重点巡检",
+    "DeepSeek/深度求索; 月之暗面/Kimi; 智谱/Zhipu/Z.ai/GLM; MiniMax/稀宇/海螺; 字节/Seed/豆包/Doubao/扣子/Coze; 阿里/阿里云/Qwen/通义千问; 百度/文心/ERNIE/千帆",
+    "DeepSeek; Moonshot AI; Kimi; Zhipu; Z.ai; GLM; MiniMax; ByteDance; Seed; Doubao; Coze; Alibaba; Qwen; Baidu; ERNIE",
+    "国内头部AI公司",
+    "每周强制逐实体扫描；提升召回与周报内容权重",
+    "重大动作优先官方源；内部信息/融资/人事可由A源确认；无重大新增也记录已巡检"
+   ]
+  },
+  {
+   "excel_row": 16,
+   "cells": [
+    "国内头部AI动作与动向",
+    "模型; 产品; API; Agent; 开源; 融资; 并购; 投资; 商业化; 客户; 合作; 价格; 降价; 涨价; 组织; 人事; 离职; 挖人; 裁员; 出海; 海外; 政策; 监管; 故障; 争议",
+    "model; product; API; agent; open source; funding; M&A; investment; commercialization; customer; partnership; pricing; organization; executive; departure; hiring; layoffs; overseas; regulation; outage; controversy",
+    "国内头部AI公司",
+    "主动探查动作/动向，不依赖热点被动召回",
+    "至少检索“实体+动作词”组合；重要事件需S/A源或多源交叉确认"
+   ]
+  },
+  {
+   "excel_row": 17,
+   "cells": [
+    "日报八个一级主体",
+    "DeepSeek/深度求索; 月之暗面/Kimi; 智谱/Zhipu/Z.ai/GLM/ChatGLM; 阿里/阿里云/Qwen/通义千问; 腾讯/混元/Hunyuan; OpenAI/ChatGPT/GPT; Anthropic/Claude; Google DeepMind/Gemini",
+    "DeepSeek; Moonshot AI; Kimi; Zhipu; Z.ai; GLM; Qwen; Hunyuan; OpenAI; ChatGPT; Anthropic; Claude; Google DeepMind; Gemini",
+    "八个一级核心主体",
+    "每日同等级重点巡检 + 顶部总览",
+    "八个主体每日必检；重大事实优先官方/S/A源"
+   ]
+  },
+  {
+   "excel_row": 18,
+   "cells": [
+    "日报动作词",
+    "发布; 上线; 升级; API; 价格; 涨价; 降价; 融资; 投资; 商业化; 客户; 合作; 离职; 人事; 裁员; 招聘; 故障; 争议; 实测; 榜单",
+    "release; launch; update; API; pricing; funding; commercialization; customer; partnership; departure; hiring; outage; controversy; benchmark",
+    "八个一级核心主体",
+    "捕捉八个核心主体当日动作与动向",
+    "实体名+动作词组合搜索"
+   ]
+  },
+  {
+   "excel_row": 19,
+   "cells": [
+    "日报重点公众号",
+    "机器之心; 量子位; 新智元; 数字生命卡兹克; 赛博禅心; 十字路口; AI科技评论; Datawhale; 财联社AI Daily; DeepSeek官方公众号; Kimi官方公众号; 智谱官方公众号; 千问官方公众号",
+    "Machine Heart; QbitAI; AI Technology Review; Datawhale; CLS AI Daily; DeepSeek official; Kimi official; Zhipu official; Qwen official",
+    "中文AI热点",
+    "公众号每日巡检",
+    "逐账号确认监测窗口内内容；四个官方公众号先查官方发布，再与核心主体/行业事件交叉检索"
+   ]
+  },
+  {
+   "excel_row": 20,
+   "cells": [
+    "日报全行业发现",
+    "国内外AI公司; 大模型; Agent; AI Infra; GPU; 推理; 融资; 并购; 政策; 监管; AI4S; 开源; 价格; 人事; 故障; 争议; 社区热点",
+    "AI companies; foundation model; agent; AI infra; GPU; inference; funding; M&A; regulation; AI4S; open source; pricing; executive; outage; controversy",
+    "全行业",
+    "Stage 1最大化召回；不因最终只展示三家而缩小范围",
+    "重大事实按S/A源或多源核验"
+   ]
+  },
+  {
+   "excel_row": 21,
+   "cells": [
+    "八核心关联外部事件",
+    "竞品降价; 开源模型; 新模型发布; API价格; 政策变化; GPU/算力; Benchmark; 开发者迁移; 市场份额; 版权/监管",
+    "competitor price cut; open-weight model; model launch; API pricing; regulation; GPU; benchmark; developer migration; market share",
+    "与八个一级核心主体存在直接竞争/政策/生态关系的外部事件",
+    "从后台全量池识别影响路径",
+    "只有存在明确影响链条时强化对应主体总览/正文归属"
+   ]
+  },
+  {
+   "excel_row": 22,
+   "cells": [
+    "八核心国际媒体专项",
+    "DeepSeek; Kimi; 智谱/GLM; 千问/Qwen; 混元/Hunyuan; OpenAI; Anthropic; Google/Gemini",
+    "DeepSeek; Moonshot AI; Kimi; Zhipu AI; Z.ai; GLM; Qwen; Hunyuan; OpenAI; Anthropic; Claude; Google DeepMind; Gemini",
+    "八个一级核心主体",
+    "每日国际媒体/开发者社区逐实体深搜",
+    "每个主体必须分别跑英文/国际媒体与社区查询；无结果也记录checked_no_hit"
+   ]
+  },
+  {
+   "excel_row": 23,
+   "cells": [
+    "海外商业/资本动作",
+    "融资; 上市; 估值; 投资; 并购; 客户; 合作; 出海; 市场份额; 监管",
+    "funding; IPO; valuation; investment; acquisition; customer; partnership; overseas; market share; regulation; sanctions",
+    "八个一级核心主体",
+    "捕捉财经、商业、资本与国际市场报道",
+    "优先Reuters/Bloomberg/FT/WSJ/The Information/SCMP/Nikkei"
+   ]
+  },
+  {
+   "excel_row": 24,
+   "cells": [
+    "海外模型/产品评价",
+    "模型; API; 开源; Agent; 编程; 推理; 速度; 价格; benchmark; 榜单; 实测",
+    "model; API; open weights; agent; coding; reasoning; latency; pricing; benchmark; leaderboard; review; test",
+    "八个一级核心主体",
+    "捕捉科技媒体与开发者评价",
+    "媒体报道与社区实测分开标记；重要事实回源"
+   ]
+  },
+  {
+   "excel_row": 25,
+   "cells": [
+    "海外热点/争议信号",
+    "海外讨论; 用户迁移; 争议; 安全; 审查; 隐私; 数据; 版权; 故障",
+    "developer reaction; migration; controversy; safety; censorship; privacy; data; copyright; outage; backlash",
+    "八个一级核心主体",
+    "捕捉海外讨论、争议与风险信号",
+    "C级社区只作为信号；负面需多源/权威媒体确认"
+   ]
+  },
+  {
+   "excel_row": 26,
+   "cells": [
+    "国内社交平台专项",
+    "微博; 小红书; 知乎; B站; Bilibili; 抖音; 微信视频号; 即刻",
+    "Weibo; Xiaohongshu; RED; Zhihu; Bilibili; Douyin; WeChat Channels; Jike",
+    "中国五个一级核心主体",
+    "每日国内社交热点召回",
+    "逐平台×实体多别名检索；记录checked_no_hit/access_limited"
+   ]
+  },
+  {
+   "excel_row": 27,
+   "cells": [
+    "社交口碑/体验动作词",
+    "实测; 好用; 难用; 变强; 变差; 翻车; 崩了; 限流; 涨价; 降价; 退款; 迁移; 替代; 对比; 跑分; benchmark; 教程; 吐槽; 投诉; 热搜; 爆火",
+    "review; hands-on; better; worse; outage; rate limit; pricing; refund; migration; alternative; comparison; benchmark; tutorial; complaint; viral",
+    "中国五个一级核心主体及其模型/产品",
+    "捕捉用户侧热点与传播信号",
+    "社交内容只作信号；事实与高风险结论必须回源核验"
+   ]
+  },
+  {
+   "excel_row": 28,
+   "cells": [
+    "大模型展示候选",
+    "大模型; 基础模型; 多模态; 推理模型; Coding模型; Agent模型; 开源模型; API; 模型价格; Benchmark; 上下文; 模型退役; 模型迁移",
+    "foundation model; frontier model; multimodal model; reasoning model; coding model; agentic model; open-weight; API; pricing; benchmark; context window; deprecation; migration",
+    "国内外头部模型公司/模型",
+    "筛选“大模型与AI行业热点”可见板块",
+    "只收行业级高价值事件；与DeepSeek/Kimi/智谱重复时归三家公司板块，不重复展示"
+   ]
+  },
+  {
+   "excel_row": 29,
+   "cells": [
+    "X/Twitter AI KOL热点",
+    "AI研究者; 开发者; 模型作者; AI Infra分析; 开源; Benchmark; Agent; Coding; 推理; 热门讨论; 高互动",
+    "AI researcher; developer; model author; AI infra; open source; benchmark; agent; coding; inference; trending; viral; hot take",
+    "X AI KOL Radar",
+    "每日强制捕捉KOL热点",
+    "逐账号检查监测窗口；高风险事实回源；原帖URL必须可追溯"
+   ]
+  },
+  {
+   "excel_row": 30,
+   "cells": [
+    "X KOL八核心交叉",
+    "DeepSeek; Kimi; 月之暗面; 智谱; GLM; Z.ai; Qwen; 通义千问; 混元; Hunyuan; OpenAI; ChatGPT; Anthropic; Claude; Google; Gemini; 对比; 迁移; benchmark; API; 价格",
+    "DeepSeek; Moonshot AI; Kimi; Zhipu; Z.ai; GLM; Qwen; Hunyuan; OpenAI; Anthropic; Claude; Google Gemini; comparison; migration; benchmark; API; pricing",
+    "八个一级核心主体",
+    "识别X/Twitter KOL对八个核心主体的评价、争论和传播",
+    "观点作为观点；涉及事实/性能数据需回源官方、榜单或原始评测"
+   ]
+  },
+  {
+   "excel_row": 31,
+   "cells": [
+    "开放热点母查询-中文",
+    "过去24小时; 当前监测窗口; 国内外媒体; 科技媒体; 垂直行业媒体; 自媒体; 海外社交媒体; 大模型; 大模型公司; AI行业; 热点新闻; DeepSeek; 智谱; Kimi; 千问; 混元; OpenAI; Anthropic; Google/Gemini; Meta; xAI; NVIDIA",
+    "past 24 hours; AI; LLM; generative AI; hot news; DeepSeek; Kimi; Zhipu; Qwen; Hunyuan; OpenAI; Anthropic; Google Gemini",
+    "全行业",
+    "V2.1第一轮无站点限制高召回母查询",
+    "禁止site:限定；先找热点再回源"
+   ]
+  },
+  {
+   "excel_row": 32,
+   "cells": [
+    "开放热点母查询-英文",
+    "AI news; LLM news; generative AI news; model company; AI infrastructure; funding; M&A; safety; enterprise AI; trending X Reddit",
+    "latest AI / LLM / generative AI news in monitoring window; DeepSeek Kimi Zhipu Qwen Hunyuan OpenAI Anthropic Google Gemini Meta xAI NVIDIA",
+    "全球AI",
+    "补足海外媒体与独家",
+    "至少1轮英语开放搜索"
+   ]
+  },
+  {
+   "excel_row": 33,
+   "cells": [
+    "全球一级核心与Frontier",
+    "OpenAI; Anthropic; Google DeepMind; Gemini; Meta AI; Llama; xAI; Grok; Mistral; Microsoft AI; AWS; Hugging Face",
+    "OpenAI; Anthropic; Google Gemini; Meta Llama; xAI Grok; Mistral; Microsoft AI; AWS; Hugging Face",
+    "OpenAI/Anthropic/Google为一级核心；其他Global Frontier为高优先扫描",
+    "逐实体主动扫描",
+    "OpenAI/Anthropic/Google必须同级深搜并进入顶部总览；其他主体不依赖被动热点召回"
+   ]
+  },
+  {
+   "excel_row": 34,
+   "cells": [
+    "AI Infra与算力热点",
+    "英伟达; NVIDIA; AMD; Broadcom; TPU; Trainium; GPU; 推理芯片; 数据中心; 电力; 网络; 财报; 出口限制",
+    "NVIDIA; AMD; Broadcom; TPU; Trainium; inference chip; GPU; data center; earnings; export control",
+    "AI Infra",
+    "捕捉影响模型成本和供给的行业级事件",
+    "可进入大模型与AI行业热点"
+   ]
+  },
+  {
+   "excel_row": 35,
+   "cells": [
+    "资本与平台生态热点",
+    "融资; 并购; 收购; IPO; 估值; Hugging Face; OpenRouter; 开发者平台; 模型路由",
+    "funding; acquisition; M&A; IPO; valuation; Hugging Face; OpenRouter; developer platform; model routing",
+    "AI资本/生态",
+    "捕捉模型公司与关键平台资本动作",
+    "重大事件可前台展示"
+   ]
+  },
+  {
+   "excel_row": 36,
+   "cells": [
+    "政策安全与影响力热点",
+    "监管; 出口管制; 版权; 诉讼; 安全事件; 模型滥用; 影响力行动; 数据; 隐私",
+    "regulation; export controls; copyright; lawsuit; security incident; influence operation; model misuse; data privacy",
+    "政策/安全",
+    "捕捉改变模型行业经营环境的事件",
+    "高风险事实强制回源"
+   ]
+  },
+  {
+   "excel_row": 37,
+   "cells": [
+    "持续发酵48小时",
+    "前48小时重大AI事件; 今日新增报道; 官方回应; 新数据; X热议; Reddit热议; KOL继续讨论",
+    "major AI events from prior 48h + new coverage/reaction/update in current window",
+    "Continuing Heat",
+    "识别跨窗口仍在升温的事件",
+    "无窗口内新增传播证据不得作为独立Event"
+   ]
+  },
+  {
+   "excel_row": 38,
+   "cells": [
+    "最终饱和度补检",
+    "换语言; 换同义词; 去掉公司名限制; AI热点; 模型; 芯片; 资本; 安全; 企业落地; 社交热点",
+    "alternate broad queries without domain filters; emerging AI topics; trending AI",
+    "全行业",
+    "Final Saturation Recheck",
+    "新增≥3个高价值Event则继续一轮"
+   ]
+  },
+  {
+   "excel_row": 39,
+   "cells": [
+    "决策层-技术",
+    "大模型发布; 模型更新; API; 开源; Benchmark; Agent; Coding; 多模态; 推理; 漏洞; 安全缺陷; 故障; 修复; AI Infra",
+    "model release; model update; API; open source; benchmark; agent; coding; multimodal; inference; vulnerability; security flaw; outage; patch; AI infra",
+    "八核心+全行业",
+    "技术层强制发现",
+    "发布/更新/漏洞/故障必须覆盖；关键数字保留metric_context"
+   ]
+  },
+  {
+   "excel_row": 40,
+   "cells": [
+    "决策层-资本",
+    "融资; 估值; 并购; IPO; 二级份额; 市值; 股价; 财报; 资本开支; AI收入; 再融资",
+    "funding; valuation; M&A; IPO; secondary sale; market cap; stock; earnings; capex; AI revenue guidance; financing",
+    "八核心+关键AI上市主体",
+    "资本层强制发现",
+    "区分一级估值与二级市值；普通波动无AI驱动不展示"
+   ]
+  },
+  {
+   "excel_row": 41,
+   "cells": [
+    "决策层-商业",
+    "产品化; 商业化; 定价; 订阅; 客户; 订单; 合作; 渠道; 部署; 生态; 诉讼; 争议; 竞争",
+    "productization; commercialization; pricing; subscription; customer; order; partnership; channel; deployment; ecosystem; lawsuit; dispute; competition",
+    "八核心+全行业",
+    "商业层强制发现",
+    "公司间商业纠纷归商业；重大事实回源"
+   ]
+  },
+  {
+   "excel_row": 42,
+   "cells": [
+    "决策层-监管",
+    "政策; 监管; 出口管制; 数据隐私; 版权; 反垄断; AI安全; 调查; 处罚; 合规; 政府执法",
+    "policy; regulation; export controls; data privacy; copyright; antitrust; AI safety; investigation; fine; compliance; enforcement",
+    "全球AI行业",
+    "监管层强制发现",
+    "优先政府/监管/法院原文"
+   ]
+  }
+ ]
+}

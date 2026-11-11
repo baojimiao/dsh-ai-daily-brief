@@ -1,0 +1,20 @@
+{
+  "description": "日报Event Pool约定；由Agent真实检索后填充。additional字段可保留于后台，前台无权展示后台QA。",
+  "schema_version": "1.0",
+  "report_date": "YYYY-MM-DD",
+  "window_start": "YYYY-MM-DD HH:MM",
+  "window_end": "YYYY-MM-DD HH:MM",
+  "daily_one_liner": "经核实的当日主线；禁止编造",
+  "daily_summary_items": ["技术：...", "资本：...", "商业：...", "监管：..."],
+  "events": [
+    {
+      "event_id": "唯一事件ID", "title": "有事实依据的标题", "summary": "80-160字事实摘要",
+      "published_at": "YYYY-MM-DD HH:MM（北京时间；仅日期时在source_time_precision标注）",
+      "source_time_precision": "minute|date|interval", "source": "来源名称", "related_url": "https://example.org/specific-article",
+      "verification": "confirmed|partially_confirmed|unverified", "source_level": "S|A|B|C|D",
+      "heat_score": 85, "hotspot_dimension": "技术|资本|商业|监管",
+      "entities": ["OpenAI"], "tags": ["大模型"], "impact": "可选客观影响", "uncertainty": "可选不确定性",
+      "reason_in_window": "fresh|continuing_heat", "source_checked_at": "YYYY-MM-DD HH:MM"
+    }
+  ]
+}

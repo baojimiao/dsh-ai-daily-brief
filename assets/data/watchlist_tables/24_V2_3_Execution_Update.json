@@ -1,0 +1,50 @@
+{
+ "sheet_name": "V2.3 Execution Update",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "更新项",
+    "V2.3规则",
+    "影响范围",
+    "执行说明"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "千问呈现名称更新",
+    "所有前台呈现统一使用“千问”",
+    "HTML/总览/报告/公众号名称",
+    "不再对外展示“通义千问”；英文Qwen可作为检索别名或必要英文识别"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "历史别名保留",
+    "检索层继续保留“通义千问 / Qwen / 阿里千问”等历史关键词",
+    "Keyword Pack/Entity aliases/Discovery",
+    "用于召回旧报道和英文信息，不得反向影响前台命名"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "一级核心地位不变",
+    "千问继续与DeepSeek、Kimi、智谱、混元、OpenAI、Anthropic、Google同等级",
+    "Core Entity Radar/QA",
+    "每日强制深搜并固定进入顶部总览"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "官方公众号命名",
+    "原“通义千问/Qwen官方公众号”统一显示为“千问官方公众号”",
+    "Daily Media Radar/Source Coverage",
+    "公众号仍为P0/S级每日必检"
+   ]
+  }
+ ]
+}

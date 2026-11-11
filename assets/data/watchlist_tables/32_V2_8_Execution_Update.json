@@ -1,0 +1,68 @@
+{
+ "sheet_name": "V2.8 Execution Update",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "变更项",
+    "V2.7风险",
+    "V2.8修复",
+    "执行结论"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "漏检事故根因",
+    "Source/Discovery Coverage可在截止前较早完成，尾部新发布或索引延迟仍可能遗漏",
+    "新增Cutoff Freshness Guard + Pre-delivery Late-Breaking Recheck",
+    "报告冻结前必须围绕WINDOW_END再扫最后6小时"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "Saturation门槛",
+    "以“新增≥3个高价值Event”作为继续条件，1个重大事件可能不足以触发",
+    "改为严重度门槛：任何1个P0/高热度/重大监管资本/八核心重大事件都必须回流",
+    "重大事件零容忍漏检"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "高时效来源",
+    "多数来源每日只要求一次状态",
+    "政府/法院/官方/快讯/披露/X/模型生态要求尾部二次复查",
+    "Source Coverage 100%不再等价于Freshness通过"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "检索索引延迟",
+    "过度依赖搜索引擎召回",
+    "高时效官方源必须Direct Latest检查",
+    "搜索引擎没召回不能判checked_no_hit"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "交付前变化",
+    "HTML Builder之后缺少强制联网确认",
+    "新增Q18/Q19交付前Latest+反向漏检审计",
+    "报告生成过程中出现的窗口内重大事件也能补回"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "审计字段",
+    "缺少发布时间和发现阶段",
+    "Event新增published_at + discovered_stage",
+    "以后可以定位漏检发生在哪个环节"
+   ]
+  }
+ ]
+}

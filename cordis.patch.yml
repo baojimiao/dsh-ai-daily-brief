@@ -1,0 +1,4 @@
+- insert:
+    - id: ai-daily-brief
+      name: 'dsh-ai-daily-brief'
+      config: {}

@@ -1,0 +1,75 @@
+{
+ "sheet_name": "Decision Lens Radar",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "热点维度",
+    "定位",
+    "每日强制覆盖",
+    "重点子维度",
+    "中文检索词",
+    "英文检索词",
+    "前台详细Section",
+    "摘要/内部判断必须回答",
+    "边界/归属规则"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "技术",
+    "判断模型/产品/基础设施的能力变化与技术风险",
+    "是",
+    "模型发布/版本更新/API/开源/Benchmark/Agent/Coding/多模态/推理/漏洞/故障/安全缺陷/关键AI Infra",
+    "发布; 更新; 升级; API; 开源; Benchmark; Agent; Coding; 多模态; 推理; 漏洞; 安全缺陷; 故障; 修复; 性能; 芯片; 算力",
+    "release; update; upgrade; API; open source; benchmark; agent; coding; multimodal; inference; vulnerability; security flaw; outage; patch; performance; chip; compute",
+    "技术热点",
+    "24小时内能力边界、技术路线或风险发生了什么变化？可能影响竞争力、成本或稳定性的哪些方面？不得给行动建议。",
+    "技术为主因时归技术；若事件核心是融资/合作/政策，则分别归资本/商业/监管，不重复展示"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "资本",
+    "判断模型公司与关键AI资产的资金、估值和资本市场变化",
+    "是",
+    "一级市场融资/估值/并购/IPO/股权交易/二级份额；二级市场市值/股价/财报/资本开支/AI收入指引/再融资",
+    "融资; 估值; 并购; 收购; IPO; 上市; 股权; 二级份额; 市值; 股价; 财报; 资本开支; AI收入; 再融资",
+    "funding; valuation; M&A; acquisition; IPO; listing; secondary sale; market cap; stock; earnings; capex; AI revenue guidance; financing",
+    "资本热点",
+    "资金和估值往哪里流？一级/二级市场如何重新定价模型公司或AI资产？不得给投资建议。",
+    "私营公司用“估值/融资”表述，上市公司用“市值/股价/财报”表述；日常波动无AI明确驱动不展示"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "商业",
+    "判断产品化、变现、客户与竞争关系",
+    "是",
+    "产品化/商业化/价格/订阅/客户/订单/渠道/合作/生态接入/企业部署/商业诉讼/竞品冲突/公开争议",
+    "产品化; 商业化; 定价; 订阅; 客户; 订单; 合作; 渠道; 部署; 生态; 诉讼; 侵权; 争议; 撕逼; 竞争",
+    "commercialization; productization; pricing; subscription; customer; order; partnership; channel; deployment; ecosystem; lawsuit; dispute; competition",
+    "商业热点",
+    "谁在把模型变成收入、客户和渠道？合作/纠纷如何改变竞争关系或商业边界？不得给行动建议。",
+    "公司间商业诉讼/竞争纠纷归商业；政府执法、合规处罚、政策性诉讼归监管"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "监管",
+    "判断政策、合规和制度变化是否改变行业经营边界",
+    "是",
+    "政策/监管/出口管制/数据隐私/版权/反垄断/AI安全规则/备案/调查/处罚/政府诉讼/行业规范",
+    "政策; 监管; 出口管制; 数据; 隐私; 版权; 反垄断; AI安全; 备案; 调查; 处罚; 合规; 政府诉讼",
+    "policy; regulation; export controls; data privacy; copyright; antitrust; AI safety; filing; investigation; fine; compliance; enforcement",
+    "监管热点",
+    "监管边界发生了什么变化？可能影响模型训练、分发、算力、数据或商业化的哪些环节？不得给合规建议。",
+    "优先监管/政府/法院原文；行业一般性讨论只有形成明确政策/合规影响时才进入监管Section"
+   ]
+  }
+ ]
+}

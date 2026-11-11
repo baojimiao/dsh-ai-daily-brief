@@ -1,0 +1,285 @@
+{
+ "sheet_name": "Discovery Coverage Ledger",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "路线ID",
+    "Discovery Route",
+    "每日必做",
+    "开放式查询模板/动作",
+    "核心目标",
+    "内部输出",
+    "状态",
+    "新增高价值Event数",
+    "备注"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "Q01",
+    "中文全网热点 Sweep（第一个联网动作-1）",
+    "是",
+    "必须先用自然语言无站点限制搜索：当前08:00→08:00窗口 国内外媒体 科技媒体 垂直媒体 自媒体 X/Twitter Reddit HN 大模型 AI 热点 发布 更新 漏洞 融资 市值/财报 合作 诉讼 争议 政策；第一轮禁止site:/domain限制",
+    "不受Watchlist、来源清单和固定实体限制，先找真正正在发生的热点",
+    "Open Hotspot Seed Pool",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "必须作为正式执行第一个联网动作；未完成不得进入任何固定来源检索"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "Q02",
+    "英文全网热点 Sweep（第一个联网动作-2）",
+    "是",
+    "latest AI / LLM / generative AI news in the monitoring window across media, tech press, vertical media, independent creators, X/Twitter, Reddit, Hacker News; releases updates vulnerabilities funding market moves partnerships lawsuits disputes policy; no site/domain filter",
+    "补足海外主流媒体、科技媒体、英文独家与Watchlist外突发实体",
+    "Open Hotspot Seed Pool",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "必须紧接中文开放Sweep完成；Seed Pool形成前不得开始Source Coverage"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "Q03",
+    "中国五个一级核心主体 Sweep",
+    "是",
+    "DeepSeek / Kimi / Moonshot / Zhipu / Z.ai / GLM / Qwen / 通义千问 / Hunyuan / 腾讯混元 + launch pricing funding API benchmark open source outage partnership",
+    "保障DeepSeek、Kimi、智谱、千问、混元五个中国一级核心主体主动深搜",
+    "Core China Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "五个中国一级核心主体均必须单独完成"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "Q04",
+    "全球三个一级核心 + Frontier Sweep",
+    "是",
+    "OpenAI / Anthropic / Google DeepMind / Gemini + Meta AI Llama / xAI Grok / Mistral + latest release product pricing funding safety enterprise",
+    "保障OpenAI、Anthropic、Google三个全球一级核心主体，并补足其他Global Frontier",
+    "Global Frontier Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "OpenAI/Anthropic/Google逐实体深搜；其余读取Global Frontier Radar执行"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "Q05",
+    "AI Infra / 芯片 / 算力 Sweep",
+    "是",
+    "NVIDIA AMD Broadcom TPU Trainium inference chip GPU data center power networking AI infra latest",
+    "捕捉影响模型成本、供给与竞争格局的基础设施热点",
+    "Infra Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "财报/供给/出口限制可进入行业热点"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "Q06",
+    "资本层 Sweep",
+    "是",
+    "AI/LLM funding valuation M&A acquisition IPO secondary sale market cap stock earnings capex AI revenue guidance; DeepSeek Kimi Zhipu OpenAI Anthropic Google Alibaba Tencent",
+    "覆盖一级市场融资/估值与二级市场市值/财报/AI相关重新定价",
+    "Capital Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "区分私营估值与上市市值；日常波动无AI明确驱动不展示"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "Q07",
+    "技术层 Sweep",
+    "是",
+    "new model release update API open source benchmark agent coding multimodal inference vulnerability security flaw outage patch AI infra performance",
+    "覆盖模型发布/更新/漏洞/故障/技术路线与关键基础设施变化",
+    "Technology Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "发布/更新/漏洞为强制动作词；关键数字保留metric_context"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "Q08",
+    "商业层 Sweep",
+    "是",
+    "AI productization commercialization pricing subscription customer contract partnership deployment channel ecosystem lawsuit dispute competitive conflict",
+    "覆盖产品化、客户、合作、定价、商业诉讼和竞争冲突",
+    "Commercial Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "公司间商业纠纷归商业；高风险事实需回源"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "Q09",
+    "监管层 Sweep",
+    "是",
+    "AI policy regulation export controls copyright data privacy antitrust AI safety filing investigation fine enforcement government lawsuit",
+    "覆盖政策、监管、合规、执法与行业经营边界变化",
+    "Regulatory Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "优先政府/监管/法院原文；与商业诉讼区分"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "Q10",
+    "X/Twitter AI KOL & Trending Sweep",
+    "是",
+    "X Latest/Trending + X AI KOL Radar + AI/model/agent/coding/open source/benchmark/inference",
+    "捕捉海外早期热点与高互动讨论",
+    "X/KOL Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "固定KOL逐账号 + 动态Sweep"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "Q11",
+    "Reddit / HN / 开发者热点 Sweep",
+    "是",
+    "Hacker News / Reddit LocalLLaMA / MachineLearning + top/new + model/API/benchmark/inference",
+    "补足开发者侧真实使用与争议",
+    "Developer Community Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "社区只作发现，事实回源"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "Q12",
+    "持续发酵 Carry-over Sweep",
+    "是",
+    "回看窗口前48小时事件，检查当前08:00→08:00窗口是否有新增报道、转发、KOL讨论、官方回应或数据变化",
+    "捕捉跨窗口仍在升温的重大事件",
+    "Continuing Heat Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "必须有窗口内新增传播证据才能进入日报"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "Q13",
+    "Emergent Entity Expansion",
+    "是",
+    "对Open Hotspot Seed Pool中新出现且不在Watchlist的公司/模型/人物/项目逐一扩展搜索",
+    "防止固定Watchlist漏掉突然爆发的新主体",
+    "Expanded Candidate Pool",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "至少扩展Top 20热点种子中的新实体"
+   ]
+  },
+  {
+   "excel_row": 15,
+   "cells": [
+    "Q14",
+    "Independent Saturation Recheck",
+    "是",
+    "换一套关键词与语言，重新做无站点限制开放搜索；同时独立回答“本窗口最重要的AI热点还有哪些不在Verified Pool中？”",
+    "用不同检索框架挑战现有事件池，找潜在漏报",
+    "Saturation / Recall Audit",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "停止条件按严重度而非数量：新增任意P0/高热度/八核心重大/重大监管资本事件，都必须回流；仅当0个高价值新增且中等新增<3时才可继续"
+   ]
+  },
+  {
+   "excel_row": 16,
+   "cells": [
+    "Q15",
+    "窗口尾部中文 Freshness Sweep",
+    "是",
+    "针对WINDOW_END前最后6小时（窗口不足6小时则全窗口）做中文无站点限制Latest搜索；技术/资本/商业/监管四维分别检索，并加入“刚刚/最新/今日/发布/通报/意见/公告/故障/融资/合作/诉讼”等词",
+    "捕捉临近截止时间才发布或刚被索引的中文重大热点",
+    "Closing Freshness Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "必须在Hotspot Editor之前执行；任何新P0/高热度事件均触发回流"
+   ]
+  },
+  {
+   "excel_row": 17,
+   "cells": [
+    "Q16",
+    "窗口尾部英文 Freshness Sweep",
+    "是",
+    "针对WINDOW_END前最后6小时做英文无站点限制latest/breaking/release/update/policy/funding/lawsuit/outage搜索；覆盖八核心+Frontier+AI infra",
+    "捕捉临近截止时间的海外突发与索引延迟",
+    "Closing Freshness Queue",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "必须在Hotspot Editor之前执行；任何新P0/高热度事件均触发回流"
+   ]
+  },
+  {
+   "excel_row": 18,
+   "cells": [
+    "Q17",
+    "高时效官方/监管/快讯源 Direct Latest Recheck",
+    "是",
+    "直接检查Cutoff Freshness Radar列出的官方最新发布页、监管/法院最新页、八核心官方Newsroom/Changelog/Status、资本披露页、Reuters/Bloomberg等快讯源、X官方/KOL与模型生态最新页；不能只依赖搜索引擎索引",
+    "消除搜索引擎索引延迟和一次性来源巡检的时间盲区",
+    "Freshness Source Recheck",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "临近截止时间的高时效来源必须二次检查；记录rechecked_at"
+   ]
+  },
+  {
+   "excel_row": 19,
+   "cells": [
+    "Q18",
+    "Pre-delivery Late-Breaking Sweep",
+    "是",
+    "HTML初稿完成后、交付前再次对WINDOW_END前最后6小时执行简短中文+英文开放Latest Sweep，并复查高时效官方/监管/快讯源",
+    "捕捉在报告生成过程中才出现/被索引的窗口内重大事件",
+    "Pre-delivery Freshness Check",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "若发现任意新P0/高热度事件，禁止直接补一条；必须重建摘要、公司雷达、热点榜和受影响Section后重新QA"
+   ]
+  },
+  {
+   "excel_row": 20,
+   "cells": [
+    "Q19",
+    "Omission Challenge / 反向漏检审计",
+    "是",
+    "以“假设当前报告漏掉了3个最重要事件”为提示，分别从监管政策、八核心公司、资本市场、X/KOL/垂直媒体四条路线重新检索；与现有Visible Event集合比对",
+    "主动寻找模型因既有答案锚定而没有继续搜索的盲点",
+    "Omission Audit",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "0个新P0/高热度事件才通过；任何高价值遗漏都必须回流"
+   ]
+  }
+ ]
+}

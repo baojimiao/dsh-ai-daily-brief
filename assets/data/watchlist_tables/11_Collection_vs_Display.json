@@ -1,0 +1,192 @@
+{
+ "sheet_name": "Collection vs Display",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "层级",
+    "范围",
+    "目标",
+    "数量规则",
+    "是否进入HTML",
+    "关键约束"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "L-1 Open Hotspot Sweep",
+    "中英文无站点限制母查询 + 新闻/媒体/社交开放检索",
+    "正式执行第一个联网动作，先发现真正热点",
+    "30–60 Seed",
+    "否",
+    "第一轮不受固定来源/实体限制；未完成不得进入L0"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "L0 来源覆盖",
+    "Source Watchlist + Extended Source Pool + Ledger",
+    "在Seed Pool形成后保证所有配置来源都实际尝试",
+    "100%",
+    "否",
+    "hit/checked_no_hit/access_limited三态"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "L1 八核心+全行业采集",
+    "八个一级核心主体 + Global Frontier + 13公众号/官号 + X KOL + 国内外媒体社区",
+    "最大化召回",
+    "60–120+ Candidate Events",
+    "否",
+    "八核心必须按技术/资本/商业/监管四维深搜"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "L2 四维热点分类",
+    "Verified Full Event Pool",
+    "把Event按技术/资本/商业/监管唯一归类，并形成客观影响说明",
+    "按实际",
+    "内部",
+    "每个可见Event必须有hotspot_dimension；impact_significance不得包含行动建议"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "L3 今日摘要与雷达",
+    "四个Hotspot Queues + 八核心聚合",
+    "先给事实结论和影响，再展示重点公司监测",
+    "今日摘要固定4维结论 + 8主体",
+    "是",
+    "不输出决策建议；前台不单独展示四维总览；八核心同级"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "L4 详细正文",
+    "技术/资本/商业/监管四个Section",
+    "按热点维度展开高价值Event",
+    "通常10–20 Event",
+    "是",
+    "Event只出现一次；某机构按主维度并入四区；Section内高→中→低严格排序；不得新增决策参考/行动建议/过程说明"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "技术层",
+    "发布/更新/API/开源/Benchmark/漏洞/故障/技术Infra",
+    "判断能力边界与技术风险",
+    "通常3–6条",
+    "是",
+    "技术为主因才归技术"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "资本层",
+    "一级融资/估值/M&A/IPO + 二级市值/股价/财报/Capex",
+    "判断资金与估值变化",
+    "通常1–5条",
+    "是",
+    "私营估值≠上市市值；普通波动不展示"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "商业层",
+    "产品化/定价/客户/订单/合作/渠道/部署/商业诉讼/竞争冲突",
+    "判断收入化与竞争关系",
+    "通常2–6条",
+    "是",
+    "公司间诉讼/撕逼归商业；政府执法归监管"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "监管层",
+    "政策/监管/出口管制/版权/数据/反垄断/安全规则/调查处罚",
+    "判断经营边界",
+    "通常1–5条",
+    "是",
+    "优先原始监管/法院来源"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "重点公司雷达",
+    "DeepSeek/Kimi/智谱/千问/混元/OpenAI/Anthropic/Google",
+    "保留持续监测",
+    "固定8行",
+    "是",
+    "只做热度+核心驱动，不重复详细Event"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "某机构",
+    "后台每日强制监测",
+    "机构成果不单列前台",
+    "后台不限",
+    "否",
+    "高价值Event按hotspot_dimension进入技术/资本/商业/监管；无新增不显示；禁止独立某机构 Section"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "全局热点榜",
+    "全部可见Event",
+    "跨维度排序",
+    "TOP10–15",
+    "是",
+    "轻量索引，不重复摘要"
+   ]
+  },
+  {
+   "excel_row": 15,
+   "cells": [
+    "QA",
+    "Source Coverage + Discovery Coverage + Saturation + 四维完整性",
+    "同时保证全与决策价值",
+    "—",
+    "否",
+    "来源100%+Discovery100%+补检达标"
+   ]
+  },
+  {
+   "excel_row": 16,
+   "cells": [
+    "L5 截止时间Freshness Guard",
+    "WINDOW_END前最后6小时 + Cutoff Freshness Radar",
+    "消除尾部发布、索引延迟、执行过程中新事件造成的漏检",
+    "F01–F08 + Q15–Q19",
+    "否",
+    "任何新P0/高热度事件必须回流重建；不能以Source Coverage=100%替代"
+   ]
+  },
+  {
+   "excel_row": 17,
+   "cells": [
+    "QA+",
+    "Source Coverage + Discovery Coverage + Cutoff Freshness + Omission Audit",
+    "同时保证全、准、鲜",
+    "—",
+    "否",
+    "高价值新增必须为0；中等新增<3；Pre-delivery recheck完成"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "sheet_name": "V2.0 Execution Update",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "V2.0变更项",
+    "新规则",
+    "影响范围",
+    "最高优先级说明"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "品牌命名",
+    "系统与前台统一改名为“AI热点日报”；日报正文优先使用“热点/热点观察/热点信号”，减少“热点”表述。",
+    "Prompt / Excel / HTML / 文件名",
+    "覆盖V1.9及更早所有命名"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "默认时间窗",
+    "默认24小时窗口固定为前一日08:00→当日08:00（UTC+8）；执行时早于08:00则取最近完整08:00窗口。",
+    "Stage 1 / Runbook / QA / HTML Header",
+    "不再默认00:00–23:59自然日"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "X/Twitter AI KOL",
+    "新增X AI KOL Radar，12个固定KOL+1个动态热点Sweep；全部进入Daily Source Coverage Ledger，逐项强制状态。",
+    "Source Watchlist / Ledger / Media Radar / Keyword Pack / QA",
+    "不能用一般X关键词搜索代替逐KOL巡检"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "HTML精简",
+    "默认HTML删除来源覆盖、海外媒体专项、热度分级等内部QA展示；后台仍保持100%覆盖与专项记录。",
+    "HTML Template / Output Contract",
+    "用户截图中的尾部黄色QA块不再出现"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "两阶段交付",
+    "首次执行只生成初审HTML；人工审核后按指令修改，并输出终版HTML+PDF。",
+    "Delivery / Runbook / Output Contract",
+    "初审阶段默认不生成PDF"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "PDF分页",
+    "终版PDF由终版HTML生成；event-card强制break-inside/page-break-inside:avoid；导出后渲染检查，事件卡片不得跨页。",
+    "HTML print CSS / PDF QA",
+    "若当前页剩余空间不足，整卡移至下一页"
+   ]
+  }
+ ]
+}

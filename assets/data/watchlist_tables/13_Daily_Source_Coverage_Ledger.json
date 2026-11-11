@@ -1,0 +1,2162 @@
+{
+ "sheet_name": "Daily Source Coverage Ledger",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "Coverage ID",
+    "来源层",
+    "源ID/原行",
+    "来源/网站",
+    "类型",
+    "优先级/层级",
+    "入口URL/检索标识",
+    "每日必检",
+    "最少检索动作",
+    "三家/某机构专项",
+    "允许状态",
+    "当日状态",
+    "覆盖证据/备注",
+    null,
+    "覆盖审计",
+    "规则"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "COV004",
+    "Source Watchlist",
+    "S004",
+    "中华人民共和国中央人民政府",
+    "政府/监管",
+    "P0",
+    "https://www.gov.cn/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    null,
+    null,
+    "禁止",
+    "空白状态；用全网搜索代替来源定向检索；因P2/P3或最终不展示而跳过"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "COV005",
+    "Source Watchlist",
+    "S005",
+    "工业和信息化部",
+    "政府/监管",
+    "P0",
+    "https://www.miit.gov.cn/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    null,
+    null,
+    "checked_no_hit",
+    "必须实际完成该来源定向检索后才能填写"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "COV006",
+    "Source Watchlist",
+    "S006",
+    "国家互联网信息办公室",
+    "政府/监管",
+    "P0",
+    "https://www.cac.gov.cn/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    null,
+    null,
+    "access_limited",
+    "登录/robots/付费墙/索引不足等导致无法充分核验"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "COV007",
+    "Source Watchlist",
+    "S007",
+    "国家发展和改革委员会",
+    "政府/监管",
+    "P1",
+    "https://www.ndrc.gov.cn/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    null,
+    null,
+    "重复来源",
+    "同一网站在不同Sheet重复出现时可复用同一次检索证据，但所有对应行均需有状态"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "COV008",
+    "Source Watchlist",
+    "S008",
+    "NIST",
+    "政府/研究机构",
+    "P1",
+    "https://www.nist.gov/artificial-intelligence",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "COV009",
+    "Source Watchlist",
+    "S009",
+    "European Commission - AI",
+    "政府/监管",
+    "P1",
+    "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "COV010",
+    "Source Watchlist",
+    "S010",
+    "arXiv",
+    "论文",
+    "P1",
+    "https://arxiv.org/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "COV011",
+    "Source Watchlist",
+    "S011",
+    "GitHub Trending",
+    "开发者平台",
+    "P1",
+    "https://github.com/trending",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "COV012",
+    "Source Watchlist",
+    "S012",
+    "Hugging Face",
+    "模型/开源平台",
+    "P1",
+    "https://huggingface.co/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "COV013",
+    "Source Watchlist",
+    "S013",
+    "Hacker News",
+    "社区",
+    "P1",
+    "https://news.ycombinator.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "COV014",
+    "Source Watchlist",
+    "S014",
+    "Reddit r/MachineLearning",
+    "社区",
+    "P1",
+    "https://www.reddit.com/r/MachineLearning/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "COV015",
+    "Source Watchlist",
+    "S015",
+    "Reddit r/LocalLLaMA",
+    "社区",
+    "P1",
+    "https://www.reddit.com/r/LocalLLaMA/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "COV016",
+    "Source Watchlist",
+    "S016",
+    "X",
+    "社交平台",
+    "P0/P1",
+    "https://x.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 15,
+   "cells": [
+    "COV017",
+    "Source Watchlist",
+    "S017",
+    "微博",
+    "社交平台",
+    "P0/P1",
+    "https://weibo.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 16,
+   "cells": [
+    "COV018",
+    "Source Watchlist",
+    "S018",
+    "知乎",
+    "社区",
+    "P1",
+    "https://www.zhihu.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 17,
+   "cells": [
+    "COV019",
+    "Source Watchlist",
+    "S020",
+    "Bilibili",
+    "视频/社区",
+    "P1/P2",
+    "https://www.bilibili.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 18,
+   "cells": [
+    "COV020",
+    "Source Watchlist",
+    "S021",
+    "Reuters",
+    "国际媒体",
+    "P0",
+    "https://www.reuters.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 19,
+   "cells": [
+    "COV021",
+    "Source Watchlist",
+    "S022",
+    "Bloomberg",
+    "国际财经媒体",
+    "P0",
+    "https://www.bloomberg.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 20,
+   "cells": [
+    "COV022",
+    "Source Watchlist",
+    "S023",
+    "Financial Times",
+    "国际财经媒体",
+    "P1",
+    "https://www.ft.com/technology",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 21,
+   "cells": [
+    "COV023",
+    "Source Watchlist",
+    "S024",
+    "The Information",
+    "科技商业媒体",
+    "P1",
+    "https://www.theinformation.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 22,
+   "cells": [
+    "COV024",
+    "Source Watchlist",
+    "S025",
+    "TechCrunch",
+    "科技媒体",
+    "P1",
+    "https://techcrunch.com/category/artificial-intelligence/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 23,
+   "cells": [
+    "COV025",
+    "Source Watchlist",
+    "S026",
+    "The Verge",
+    "科技媒体",
+    "P1",
+    "https://www.theverge.com/ai-artificial-intelligence",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 24,
+   "cells": [
+    "COV026",
+    "Source Watchlist",
+    "S027",
+    "WIRED",
+    "科技媒体",
+    "P1",
+    "https://www.wired.com/tag/artificial-intelligence/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 25,
+   "cells": [
+    "COV027",
+    "Source Watchlist",
+    "S028",
+    "CNBC",
+    "财经媒体",
+    "P1",
+    "https://www.cnbc.com/artificial-intelligence/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 26,
+   "cells": [
+    "COV028",
+    "Source Watchlist",
+    "S029",
+    "Axios",
+    "新闻媒体",
+    "P1",
+    "https://www.axios.com/technology",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 27,
+   "cells": [
+    "COV029",
+    "Source Watchlist",
+    "S030",
+    "VentureBeat",
+    "AI/科技媒体",
+    "P1",
+    "https://venturebeat.com/category/ai/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 28,
+   "cells": [
+    "COV030",
+    "Source Watchlist",
+    "S031",
+    "MIT Technology Review",
+    "科技媒体",
+    "P1",
+    "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 29,
+   "cells": [
+    "COV031",
+    "Source Watchlist",
+    "S040",
+    "晚点 LatePost",
+    "商业/科技媒体",
+    "P0",
+    "https://www.latepost.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 30,
+   "cells": [
+    "COV032",
+    "Source Watchlist",
+    "S041",
+    "36氪",
+    "科技/创投媒体",
+    "P1",
+    "https://36kr.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 31,
+   "cells": [
+    "COV033",
+    "Source Watchlist",
+    "S042",
+    "机器之心",
+    "AI垂直媒体",
+    "P0",
+    "https://www.jiqizhixin.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 32,
+   "cells": [
+    "COV034",
+    "Source Watchlist",
+    "S043",
+    "量子位",
+    "AI垂直媒体",
+    "P0",
+    "https://www.qbitai.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 33,
+   "cells": [
+    "COV035",
+    "Source Watchlist",
+    "S044",
+    "极客公园",
+    "科技媒体",
+    "P1",
+    "https://www.geekpark.net/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 34,
+   "cells": [
+    "COV036",
+    "Source Watchlist",
+    "S045",
+    "雷峰网",
+    "科技媒体",
+    "P1",
+    "https://www.leiphone.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 35,
+   "cells": [
+    "COV037",
+    "Source Watchlist",
+    "S046",
+    "InfoQ 中文",
+    "技术媒体",
+    "P1",
+    "https://www.infoq.cn/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 36,
+   "cells": [
+    "COV038",
+    "Source Watchlist",
+    "S047",
+    "钛媒体",
+    "科技财经媒体",
+    "P1",
+    "https://www.tmtpost.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 37,
+   "cells": [
+    "COV039",
+    "Source Watchlist",
+    "S048",
+    "甲子光年",
+    "产业科技媒体",
+    "P1",
+    "https://www.jazzyear.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 38,
+   "cells": [
+    "COV040",
+    "Source Watchlist",
+    "S049",
+    "财新",
+    "财经媒体",
+    "P0/P1",
+    "https://www.caixin.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 39,
+   "cells": [
+    "COV041",
+    "Source Watchlist",
+    "S050",
+    "财联社",
+    "财经媒体",
+    "P1",
+    "https://www.cls.cn/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 40,
+   "cells": [
+    "COV042",
+    "Source Watchlist",
+    "S051",
+    "第一财经",
+    "财经媒体",
+    "P1",
+    "https://www.yicai.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 41,
+   "cells": [
+    "COV043",
+    "Source Watchlist",
+    "S052",
+    "澎湃新闻",
+    "综合媒体",
+    "P2",
+    "https://www.thepaper.cn/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 42,
+   "cells": [
+    "COV044",
+    "Source Watchlist",
+    "S061",
+    "新智元",
+    "AI垂直媒体/公众号",
+    "P0",
+    "新智元 / 新智元",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 43,
+   "cells": [
+    "COV045",
+    "Source Watchlist",
+    "S062",
+    "数字生命卡兹克",
+    "AI自媒体/公众号",
+    "P0",
+    "数字生命卡兹克 / 数字生命卡兹克",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 44,
+   "cells": [
+    "COV046",
+    "Source Watchlist",
+    "S063",
+    "赛博禅心",
+    "AI自媒体/公众号",
+    "P0",
+    "赛博禅心 / 赛博禅心",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 45,
+   "cells": [
+    "COV047",
+    "Source Watchlist",
+    "S064",
+    "十字路口",
+    "科技/商业公众号",
+    "P0",
+    "十字路口 / 十字路口",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 46,
+   "cells": [
+    "COV048",
+    "Source Watchlist",
+    "S066",
+    "Wall Street Journal",
+    "国际财经媒体",
+    "P0",
+    "https://www.wsj.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 47,
+   "cells": [
+    "COV049",
+    "Source Watchlist",
+    "S067",
+    "Ars Technica",
+    "科技媒体",
+    "P0/P1",
+    "https://arstechnica.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 48,
+   "cells": [
+    "COV050",
+    "Source Watchlist",
+    "S068",
+    "The Register",
+    "科技/IT媒体",
+    "P0/P1",
+    "https://www.theregister.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 49,
+   "cells": [
+    "COV051",
+    "Source Watchlist",
+    "S069",
+    "South China Morning Post",
+    "国际/亚洲媒体",
+    "P0",
+    "https://www.scmp.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 50,
+   "cells": [
+    "COV052",
+    "Source Watchlist",
+    "S070",
+    "Nikkei Asia",
+    "国际财经媒体",
+    "P0/P1",
+    "https://asia.nikkei.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 51,
+   "cells": [
+    "COV053",
+    "Source Watchlist",
+    "S071",
+    "Rest of World",
+    "国际科技媒体",
+    "P1",
+    "https://restofworld.org/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "三家专项+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 52,
+   "cells": [
+    "COV054",
+    "Source Watchlist",
+    "S072",
+    "小红书",
+    "社交/内容平台",
+    "P1",
+    "https://www.xiaohongshu.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 53,
+   "cells": [
+    "COV055",
+    "Source Watchlist",
+    "S073",
+    "抖音",
+    "短视频/社交平台",
+    "P1/P2",
+    "https://www.douyin.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 54,
+   "cells": [
+    "COV056",
+    "Source Watchlist",
+    "S074",
+    "微信视频号",
+    "视频/社交平台",
+    "P1/P2",
+    "微信视频号 / 关键词+重点账号",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 55,
+   "cells": [
+    "COV057",
+    "Source Watchlist",
+    "S075",
+    "即刻",
+    "社区/社交平台",
+    "P2",
+    "https://web.okjike.com/",
+    "是",
+    "至少1次来源/域名定向检索；检查监测窗口内最新内容；有命中则回源具体页",
+    "全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 56,
+   "cells": [
+    "COV058",
+    "Extended Source Pool",
+    "EXT001",
+    "Phys.org",
+    "科学新闻",
+    "P2/B",
+    "Phys.org（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI4S/科研发现；回源论文/机构"
+   ]
+  },
+  {
+   "excel_row": 57,
+   "cells": [
+    "COV059",
+    "Extended Source Pool",
+    "EXT002",
+    "New Scientist",
+    "科学媒体",
+    "P2/A/B",
+    "New Scientist（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：科学与AI趋势；部分付费"
+   ]
+  },
+  {
+   "excel_row": 58,
+   "cells": [
+    "COV060",
+    "Extended Source Pool",
+    "EXT003",
+    "Cell",
+    "学术期刊",
+    "P2/S",
+    "Cell（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：生命科学AI；按主题检索"
+   ]
+  },
+  {
+   "excel_row": 59,
+   "cells": [
+    "COV061",
+    "Extended Source Pool",
+    "EXT003",
+    "Neuron",
+    "学术期刊",
+    "P2/S",
+    "Neuron（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：生命科学AI；按主题检索"
+   ]
+  },
+  {
+   "excel_row": 60,
+   "cells": [
+    "COV062",
+    "Extended Source Pool",
+    "EXT004",
+    "The Lancet",
+    "学术期刊",
+    "P2/S",
+    "The Lancet（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：医学AI；按医学主题检索"
+   ]
+  },
+  {
+   "excel_row": 61,
+   "cells": [
+    "COV063",
+    "Extended Source Pool",
+    "EXT005",
+    "Bioinformatics (OUP)",
+    "学术期刊",
+    "P2/S",
+    "Bioinformatics (OUP)（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：生信AI；按关键词"
+   ]
+  },
+  {
+   "excel_row": 62,
+   "cells": [
+    "COV064",
+    "Extended Source Pool",
+    "EXT006",
+    "BMC Bioinformatics",
+    "学术期刊",
+    "P2/S",
+    "BMC Bioinformatics（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：生信AI；按关键词"
+   ]
+  },
+  {
+   "excel_row": 63,
+   "cells": [
+    "COV065",
+    "Extended Source Pool",
+    "EXT007",
+    "Fierce Biotech",
+    "产业媒体",
+    "P2/B",
+    "Fierce Biotech（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI+药物/生物技术；AI4S补充"
+   ]
+  },
+  {
+   "excel_row": 64,
+   "cells": [
+    "COV066",
+    "Extended Source Pool",
+    "EXT008",
+    "BioSpace",
+    "产业媒体",
+    "P2/B",
+    "BioSpace（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：生物医药公司/融资；AI4S商业化"
+   ]
+  },
+  {
+   "excel_row": 65,
+   "cells": [
+    "COV067",
+    "Extended Source Pool",
+    "EXT009",
+    "SciTechDaily",
+    "科学新闻",
+    "P3/B",
+    "SciTechDaily（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：科研发现；需回源"
+   ]
+  },
+  {
+   "excel_row": 66,
+   "cells": [
+    "COV068",
+    "Extended Source Pool",
+    "EXT010",
+    "TechXplore",
+    "科技新闻",
+    "P3/B",
+    "TechXplore（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：技术/科研发现；需回源"
+   ]
+  },
+  {
+   "excel_row": 67,
+   "cells": [
+    "COV069",
+    "Extended Source Pool",
+    "EXT011",
+    "GeekWire",
+    "科技媒体",
+    "P3/B",
+    "GeekWire（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：美国科技公司；地区性补充"
+   ]
+  },
+  {
+   "excel_row": 68,
+   "cells": [
+    "COV070",
+    "Extended Source Pool",
+    "EXT012",
+    "ZDNET AI",
+    "科技媒体",
+    "P3/B",
+    "ZDNET AI（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：产品/企业IT；产品补充"
+   ]
+  },
+  {
+   "excel_row": 69,
+   "cells": [
+    "COV071",
+    "Extended Source Pool",
+    "EXT013",
+    "The Register",
+    "科技媒体",
+    "P2/B",
+    "The Register（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：基础设施/争议；对故障和安全较敏感"
+   ]
+  },
+  {
+   "excel_row": 70,
+   "cells": [
+    "COV072",
+    "Extended Source Pool",
+    "EXT014",
+    "Stack Overflow Blog",
+    "开发者平台",
+    "P3/B/C",
+    "Stack Overflow Blog（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：开发者趋势；工程补充"
+   ]
+  },
+  {
+   "excel_row": 71,
+   "cells": [
+    "COV073",
+    "Extended Source Pool",
+    "EXT015",
+    "Next Platform",
+    "硬件/Infra媒体",
+    "P2/B",
+    "Next Platform（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI硬件/数据中心；某品牌相关"
+   ]
+  },
+  {
+   "excel_row": 72,
+   "cells": [
+    "COV074",
+    "Extended Source Pool",
+    "EXT016",
+    "Tom's Hardware",
+    "硬件媒体",
+    "P2/B",
+    "Tom's Hardware（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：GPU/芯片；硬件补充"
+   ]
+  },
+  {
+   "excel_row": 73,
+   "cells": [
+    "COV075",
+    "Extended Source Pool",
+    "EXT017",
+    "AnandTech",
+    "硬件媒体",
+    "P3/B",
+    "AnandTech（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：芯片/硬件；低频"
+   ]
+  },
+  {
+   "excel_row": 74,
+   "cells": [
+    "COV076",
+    "Extended Source Pool",
+    "EXT018",
+    "ACM",
+    "学术组织/媒体",
+    "P2/S/B",
+    "ACM（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：计算机科学研究；按主题"
+   ]
+  },
+  {
+   "excel_row": 75,
+   "cells": [
+    "COV077",
+    "Extended Source Pool",
+    "EXT018",
+    "CACM",
+    "学术组织/媒体",
+    "P2/S/B",
+    "CACM（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：计算机科学研究；按主题"
+   ]
+  },
+  {
+   "excel_row": 76,
+   "cells": [
+    "COV078",
+    "Extended Source Pool",
+    "EXT019",
+    "JSTOR Daily",
+    "知识媒体",
+    "P3/B",
+    "JSTOR Daily（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：科学社会议题；低频"
+   ]
+  },
+  {
+   "excel_row": 77,
+   "cells": [
+    "COV079",
+    "Extended Source Pool",
+    "EXT020",
+    "Columbia News",
+    "高校新闻",
+    "P3/S/B",
+    "Columbia News（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：高校研究；机构源"
+   ]
+  },
+  {
+   "excel_row": 78,
+   "cells": [
+    "COV080",
+    "Extended Source Pool",
+    "EXT021",
+    "CMU ML Blog",
+    "高校实验室",
+    "P2/S/B",
+    "CMU ML Blog（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：ML研究；研究风向"
+   ]
+  },
+  {
+   "excel_row": 79,
+   "cells": [
+    "COV081",
+    "Extended Source Pool",
+    "EXT022",
+    "Stanford AI Blog",
+    "高校实验室",
+    "P2/S/B",
+    "Stanford AI Blog（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI研究；研究风向"
+   ]
+  },
+  {
+   "excel_row": 80,
+   "cells": [
+    "COV082",
+    "Extended Source Pool",
+    "EXT023",
+    "MIT CSAIL",
+    "高校实验室",
+    "P2/S/B",
+    "MIT CSAIL（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI研究；研究风向"
+   ]
+  },
+  {
+   "excel_row": 81,
+   "cells": [
+    "COV083",
+    "Extended Source Pool",
+    "EXT024",
+    "Mila Blog",
+    "研究机构",
+    "P2/S/B",
+    "Mila Blog（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI研究；研究风向"
+   ]
+  },
+  {
+   "excel_row": 82,
+   "cells": [
+    "COV084",
+    "Extended Source Pool",
+    "EXT025",
+    "Google Developers Blog",
+    "公司技术博客",
+    "P2/S",
+    "Google Developers Blog（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：开发者/开源；产品技术"
+   ]
+  },
+  {
+   "excel_row": 83,
+   "cells": [
+    "COV085",
+    "Extended Source Pool",
+    "EXT025",
+    "Google Open Source Blog",
+    "公司技术博客",
+    "P2/S",
+    "Google Open Source Blog（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：开发者/开源；产品技术"
+   ]
+  },
+  {
+   "excel_row": 84,
+   "cells": [
+    "COV086",
+    "Extended Source Pool",
+    "EXT026",
+    "GitHub Blog",
+    "公司技术博客",
+    "P2/S/B",
+    "GitHub Blog（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：开发者生态；代码/Agent"
+   ]
+  },
+  {
+   "excel_row": 85,
+   "cells": [
+    "COV087",
+    "Extended Source Pool",
+    "EXT027",
+    "CB Insights Blog",
+    "行业研究",
+    "P3/B",
+    "CB Insights Blog（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：创业/融资趋势；趋势补充"
+   ]
+  },
+  {
+   "excel_row": 86,
+   "cells": [
+    "COV088",
+    "Extended Source Pool",
+    "EXT028",
+    "Scientific American",
+    "科学媒体",
+    "P3/A/B",
+    "Scientific American（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：科学社会议题；低频"
+   ]
+  },
+  {
+   "excel_row": 87,
+   "cells": [
+    "COV089",
+    "Extended Source Pool",
+    "EXT029",
+    "Business Insider Tech",
+    "商业媒体",
+    "P3/B",
+    "Business Insider Tech（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：公司/人事/内幕；需交叉验证"
+   ]
+  },
+  {
+   "excel_row": 88,
+   "cells": [
+    "COV090",
+    "Extended Source Pool",
+    "EXT030",
+    "Washington Post Technology",
+    "综合媒体",
+    "P3/A",
+    "Washington Post Technology（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：政策/社会；按重大议题"
+   ]
+  },
+  {
+   "excel_row": 89,
+   "cells": [
+    "COV091",
+    "Extended Source Pool",
+    "EXT031",
+    "Solidot",
+    "中文科技社区/媒体",
+    "P3/B/C",
+    "Solidot（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：中文技术热点；Discovery"
+   ]
+  },
+  {
+   "excel_row": 90,
+   "cells": [
+    "COV092",
+    "Extended Source Pool",
+    "EXT032",
+    "cnBeta",
+    "中文科技媒体",
+    "P3/C/B",
+    "cnBeta（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：产品/快讯；Discovery"
+   ]
+  },
+  {
+   "excel_row": 91,
+   "cells": [
+    "COV093",
+    "Extended Source Pool",
+    "EXT033",
+    "AI Art Weekly",
+    "垂直通讯",
+    "P3/C/B",
+    "AI Art Weekly（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI艺术；仅当AI Art成为热点"
+   ]
+  },
+  {
+   "excel_row": 92,
+   "cells": [
+    "COV094",
+    "Extended Source Pool",
+    "EXT034",
+    "Leonardo",
+    "学术期刊",
+    "P3/S",
+    "Leonardo（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI Art；专题启用"
+   ]
+  },
+  {
+   "excel_row": 93,
+   "cells": [
+    "COV095",
+    "Extended Source Pool",
+    "EXT034",
+    "Computer Music Journal",
+    "学术期刊",
+    "P3/S",
+    "Computer Music Journal（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI Art；专题启用"
+   ]
+  },
+  {
+   "excel_row": 94,
+   "cells": [
+    "COV096",
+    "Extended Source Pool",
+    "EXT034",
+    "Digital Creativity",
+    "学术期刊",
+    "P3/S",
+    "Digital Creativity（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI Art；专题启用"
+   ]
+  },
+  {
+   "excel_row": 95,
+   "cells": [
+    "COV097",
+    "Extended Source Pool",
+    "EXT035",
+    "AIartists.org",
+    "垂直站点",
+    "P3/C/B",
+    "AIartists.org（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI艺术生态；专题启用"
+   ]
+  },
+  {
+   "excel_row": 96,
+   "cells": [
+    "COV098",
+    "Extended Source Pool",
+    "EXT036",
+    "Brookings",
+    "智库",
+    "P2/A/B",
+    "Brookings（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI政策；政策背景"
+   ]
+  },
+  {
+   "excel_row": 97,
+   "cells": [
+    "COV099",
+    "Extended Source Pool",
+    "EXT037",
+    "McKinsey",
+    "咨询机构",
+    "P3/B",
+    "McKinsey（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：行业趋势；不做突发核验"
+   ]
+  },
+  {
+   "excel_row": 98,
+   "cells": [
+    "COV100",
+    "Extended Source Pool",
+    "EXT037",
+    "BCG",
+    "咨询机构",
+    "P3/B",
+    "BCG（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：行业趋势；不做突发核验"
+   ]
+  },
+  {
+   "excel_row": 99,
+   "cells": [
+    "COV101",
+    "Extended Source Pool",
+    "EXT038",
+    "ARK Invest",
+    "投资研究",
+    "P3/C/B",
+    "ARK Invest（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：资本观点；观点类"
+   ]
+  },
+  {
+   "excel_row": 100,
+   "cells": [
+    "COV102",
+    "Extended Source Pool",
+    "EXT039",
+    "AI Topics",
+    "信息聚合",
+    "P3/C",
+    "AI Topics（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：AI新闻发现；Discovery only"
+   ]
+  },
+  {
+   "excel_row": 101,
+   "cells": [
+    "COV103",
+    "Extended Source Pool",
+    "EXT040",
+    "一亩三分地",
+    "社区",
+    "P2/C",
+    "一亩三分地（按来源名/域名定向检索）",
+    "是",
+    "至少1次来源定向检索；检索监测窗口内AI相关更新；不得因P2/P3跳过",
+    "全行业",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "用途：人才、裁员、留学生消息；灰色情报；需验证"
+   ]
+  },
+  {
+   "excel_row": 102,
+   "cells": [
+    "COV104",
+    "Source Watchlist",
+    "S076",
+    "AI科技评论",
+    "AI垂直媒体/公众号",
+    "P0",
+    "AI科技评论 / 微信生态 / 公开索引",
+    "是",
+    "至少1次逐账号/来源定向检索；检查监测窗口内AI内容；命中后回源具体文章",
+    "全行业+三家交叉",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "强制公众号新增 V1.8"
+   ]
+  },
+  {
+   "excel_row": 103,
+   "cells": [
+    "COV105",
+    "Source Watchlist",
+    "S077",
+    "Datawhale",
+    "AI开源社区/公众号",
+    "P0",
+    "Datawhale / 微信生态 / GitHub / 公开索引",
+    "是",
+    "至少1次逐账号/来源定向检索；检查监测窗口内AI内容；开源/论文命中回到GitHub/论文原页",
+    "全行业+三家交叉",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "强制公众号新增 V1.8"
+   ]
+  },
+  {
+   "excel_row": 104,
+   "cells": [
+    "COV106",
+    "Source Watchlist",
+    "S078",
+    "财联社AI Daily",
+    "财经/AI垂直栏目/公众号",
+    "P0",
+    "财联社AI Daily / 财联社 / 微信生态",
+    "是",
+    "至少1次逐账号/来源定向检索；检查监测窗口内AI内容；重大事实回到具体报道或原始源",
+    "全行业+三家交叉",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "强制公众号新增 V1.8"
+   ]
+  },
+  {
+   "excel_row": 105,
+   "cells": [
+    "COV107",
+    "Source Watchlist",
+    "S079",
+    "DeepSeek官方公众号",
+    "公司官方公众号",
+    "P0/S",
+    "DeepSeek官方公众号 / 微信生态 / 公开索引",
+    "是",
+    "逐账号检查监测窗口内全部官方更新；若访问受限，转查官网/X/微博等官方渠道并标记access_limited",
+    "DeepSeek专项",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "三家官方公众号新增 V1.8"
+   ]
+  },
+  {
+   "excel_row": 106,
+   "cells": [
+    "COV108",
+    "Source Watchlist",
+    "S080",
+    "Kimi官方公众号",
+    "公司官方公众号",
+    "P0/S",
+    "Kimi官方公众号 / 微信生态 / 公开索引",
+    "是",
+    "逐账号检查监测窗口内全部官方更新；若访问受限，转查官网/微博/X等官方渠道并标记access_limited",
+    "Kimi专项",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "三家官方公众号新增 V1.8"
+   ]
+  },
+  {
+   "excel_row": 107,
+   "cells": [
+    "COV109",
+    "Source Watchlist",
+    "S081",
+    "智谱官方公众号",
+    "公司官方公众号",
+    "P0/S",
+    "智谱官方公众号 / 微信生态 / 公开索引",
+    "是",
+    "逐账号检查监测窗口内全部官方更新；若访问受限，转查官网/微博/X等官方渠道并标记access_limited",
+    "智谱专项",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "三家官方公众号新增 V1.8"
+   ]
+  },
+  {
+   "excel_row": 108,
+   "cells": [
+    "COV110",
+    "Source Watchlist",
+    "S082",
+    "千问官方公众号",
+    "公司官方公众号",
+    "P0/S",
+    "千问官方公众号 / 微信生态 / 公开索引",
+    "是",
+    "逐账号检查监测窗口内全部官方更新；若访问受限，转查Qwen官网/阿里云官网/微博/X/GitHub等官方渠道并标记access_limited",
+    "全行业大模型专项；强关联三家时转对应主体",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "Qwen官方公众号新增 V1.9"
+   ]
+  },
+  {
+   "excel_row": 109,
+   "cells": [
+    "COV111",
+    "Source Watchlist",
+    "S083",
+    "Andrej Karpathy",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Andrej Karpathy / https://x.com/karpathy",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 110,
+   "cells": [
+    "COV112",
+    "Source Watchlist",
+    "S084",
+    "Yann LeCun",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Yann LeCun / https://x.com/ylecun",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 111,
+   "cells": [
+    "COV113",
+    "Source Watchlist",
+    "S085",
+    "François Chollet",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "François Chollet / https://x.com/fchollet",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 112,
+   "cells": [
+    "COV114",
+    "Source Watchlist",
+    "S086",
+    "Jim Fan",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Jim Fan / https://x.com/DrJimFan",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 113,
+   "cells": [
+    "COV115",
+    "Source Watchlist",
+    "S087",
+    "Nathan Lambert",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Nathan Lambert / https://x.com/natolambert",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 114,
+   "cells": [
+    "COV116",
+    "Source Watchlist",
+    "S088",
+    "Simon Willison",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Simon Willison / https://x.com/simonw",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 115,
+   "cells": [
+    "COV117",
+    "Source Watchlist",
+    "S089",
+    "Sebastian Raschka",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Sebastian Raschka / https://x.com/rasbt",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 116,
+   "cells": [
+    "COV118",
+    "Source Watchlist",
+    "S090",
+    "swyx",
+    "X/Twitter AI KOL",
+    "P0/C",
+    "swyx / https://x.com/swyx",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 117,
+   "cells": [
+    "COV119",
+    "Source Watchlist",
+    "S091",
+    "Ethan Mollick",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Ethan Mollick / https://x.com/emollick",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 118,
+   "cells": [
+    "COV120",
+    "Source Watchlist",
+    "S092",
+    "Nat Friedman",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Nat Friedman / https://x.com/natfriedman",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 119,
+   "cells": [
+    "COV121",
+    "Source Watchlist",
+    "S093",
+    "Dylan Patel",
+    "X/Twitter AI KOL",
+    "P0/B/C",
+    "Dylan Patel / https://x.com/dylan522p",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 120,
+   "cells": [
+    "COV122",
+    "Source Watchlist",
+    "S094",
+    "Aravind Srinivas",
+    "X/Twitter AI KOL/公司创始人",
+    "P0/B/C",
+    "Aravind Srinivas / https://x.com/AravSrinivas",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 121,
+   "cells": [
+    "COV123",
+    "Source Watchlist",
+    "S095",
+    "X/Twitter AI KOL 动态热点 Sweep",
+    "X/Twitter动态热点",
+    "P0/C",
+    "X/Twitter AI KOL 动态热点 Sweep / https://x.com/",
+    "是",
+    "至少1次逐账号/来源定向检索；限定默认前一日08:00→当日08:00窗口；检查原帖/引用/转发与高互动主题；不得用一般X搜索代替",
+    "全行业X KOL专项；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "hit / checked_no_hit / access_limited",
+    null,
+    "V2.0新增X/Twitter AI KOL强制任务"
+   ]
+  },
+  {
+   "excel_row": 122,
+   "cells": [
+    "COV124",
+    "Source Watchlist",
+    "S096",
+    "U.S. SEC EDGAR",
+    "证券监管/公司披露",
+    "P0",
+    "https://www.sec.gov/edgar/search/",
+    "是",
+    "至少1次来源/公司定向检索；检查窗口内财报/8-K/融资/M&A/风险披露",
+    "资本/监管+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 123,
+   "cells": [
+    "COV125",
+    "Source Watchlist",
+    "S097",
+    "HKEXnews 港交所披露易",
+    "证券交易所/公司披露",
+    "P0",
+    "https://www1.hkexnews.hk/",
+    "是",
+    "至少1次来源/公司定向检索；检查窗口内业绩/配售/融资/重大交易",
+    "资本/监管+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 124,
+   "cells": [
+    "COV126",
+    "Source Watchlist",
+    "S098",
+    "上海证券交易所",
+    "证券交易所/公司披露",
+    "P1",
+    "https://www.sse.com.cn/",
+    "是",
+    "至少1次交易所/公司定向检索；检查窗口内公告/监管/融资",
+    "资本/监管+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 125,
+   "cells": [
+    "COV127",
+    "Source Watchlist",
+    "S099",
+    "深圳证券交易所",
+    "证券交易所/公司披露",
+    "P1",
+    "https://www.szse.cn/",
+    "是",
+    "至少1次交易所/公司定向检索；检查窗口内公告/监管/融资",
+    "资本/监管+全行业",
+    "hit / checked_no_hit / access_limited"
+   ]
+  }
+ ]
+}

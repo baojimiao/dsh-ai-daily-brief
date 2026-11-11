@@ -1,0 +1,165 @@
+{
+ "sheet_name": "Daily Runbook",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "阶段",
+    "输入",
+    "模型任务",
+    "输出",
+    "停止条件"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "-1 Open Hotspot Sweep（绝对先行）",
+    "窗口 + Discovery Coverage Ledger",
+    "第一个联网动作：先中文、再英文无站点限制母查询；第一轮禁止site:/固定域名/只按Watchlist搜索。",
+    "Open Hotspot Seed Pool + Q01/Q02状态",
+    "Q01/Q02未完成，任何后续检索都不得开始"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "00 Source Universe",
+    "Source Watchlist + Extended Source Pool + Daily Source Coverage Ledger + Seed Pool",
+    "Seed Pool形成后再建立全部必检来源任务。",
+    "Required Source Universe",
+    "Seed Pool已建立且来源清单完整"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "01 Source-by-Source Sweep",
+    "Required Source Universe + Seed Pool",
+    "逐来源检索并记录hit/checked_no_hit/access_limited；P2/P3仅降深度。",
+    "Source Coverage 100% + Source Hits",
+    "Coverage未100%不得编辑"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "02 Eight-Core Entity Sweep",
+    "Core Entity Radar + Seed Pool",
+    "八个一级核心主体逐一按技术/资本/商业/监管四维深搜；再扩展Frontier和新实体。",
+    "Eight-Core Queues + Expanded Pool",
+    "八核心四维动作均完成"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "03 Four-Lens Deep Search",
+    "Decision Lens Radar + Capital Market Radar + Discovery Coverage Ledger",
+    "分别完成技术、资本、商业、监管四条强制路线。",
+    "Technology/Capital/Commercial/Regulatory Queues",
+    "四维均有状态"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "04 Media / Social / KOL",
+    "13公众号/官号 + Overseas Media Radar + X AI KOL Radar + 国内社交",
+    "逐账号/平台/媒体/KOL强制搜索；重要事实回源。",
+    "Media/Social/KOL Hits",
+    "强制专项完成"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "05 Continuing Heat & Window Check",
+    "当前候选 + 前48小时重大事件",
+    "仅保留本窗口出现新报道/回应/数据/扩散的持续发酵事件。",
+    "Window-qualified Pool",
+    "旧闻无新证据不得展示"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "06 Full Event Editor",
+    "全部候选",
+    "去重、核验、heat_score、channel_coverage、related_url、metric_context、published_at、discovered_stage；生成hotspot_dimension/impact_significance。",
+    "Verified Full Event Pool + Four Hotspot Queues + 某机构 Watch Queue",
+    "每个可见候选字段完整"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "07 Independent Saturation / Recall Audit",
+    "Verified Pool + Discovery Coverage Ledger",
+    "换词/换语言开放补检，并独立挑战“还有哪些重要事件没在Pool里”。停止按严重度判断，不按纯数量判断。",
+    "Recall Audit Result",
+    "0个新P0/高热度/八核心重大/重大监管资本事件；中等新增<3"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "08 Cutoff Freshness Guard",
+    "Cutoff Freshness Radar + WINDOW_END",
+    "对WINDOW_END前最后6小时执行中文/英文Latest Sweep + 高时效官方/监管/快讯/资本/X/模型生态直接复查。",
+    "Closing Freshness Queue + Freshness Radar状态",
+    "F01–F08全部有状态；任何新高价值事件回到02–07"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "09 Hotspot Editor",
+    "Four Hotspot Queues + Eight-Core aggregates + 某机构 Watch Queue",
+    "生成今日摘要、八核心公司雷达、TOP10–15全局榜和四维Section。重点公司无达标事件时只写“无重大新增”；四维Section严格高→中→低排序；某机构事件按主维度并入四区；禁止过程性话术和行动建议。",
+    "Hotspot Brief Manuscript",
+    "通常10–20个Event；无已知高价值遗漏；无独立某机构；无过程性废话；热度排序通过"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "10 HTML Builder",
+    "Hotspot Brief Manuscript + HTML Template",
+    "生成初审HTML：Header→今日摘要→重点公司雷达→全局热点榜→技术/资本/商业/监管。模板外不得新增某机构、建议、QA、审计或结尾说明板块。",
+    "AI热点日报_YYYYMMDD.html",
+    "结构符合模板；HTML源码不含INTERNAL_QA/OPTIONAL_某机构_SECTION"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "11 Pre-delivery Freshness Recheck",
+    "Draft HTML + Cutoff Freshness Radar + Discovery Coverage Ledger",
+    "交付前再次执行Q18/Q19：窗口尾部Latest开放复查 + 反向漏检审计。若发现新P0/高热度事件，重建摘要/雷达/排名/受影响Section，不得仅追加。",
+    "Freshness-cleared Draft",
+    "0个新P0/高热度遗漏；Q18/Q19完成"
+   ]
+  },
+  {
+   "excel_row": 15,
+   "cells": [
+    "12 QA & Delivery",
+    "Freshness-cleared HTML + Ledgers + Verified Pool",
+    "检查双Coverage、Cutoff Freshness、来源、URL、时间、数值、去重、八核心、禁建议、重点公司雷达无废话、某机构不单列、四维热度排序、HTML无内部QA。",
+    "Approved Draft HTML",
+    "任一硬门禁失败不得交付"
+   ]
+  },
+  {
+   "excel_row": 16,
+   "cells": [
+    "13 Human Review & Finalize",
+    "Approved Draft HTML + 人工增删改指令",
+    "按指令修改并输出终版HTML+PDF；终版前再执行一次窗口内重大新事件确认；PDF卡片不跨页。",
+    "终版HTML + PDF",
+    "HTML/PDF一致且卡片完整"
+   ]
+  }
+ ]
+}

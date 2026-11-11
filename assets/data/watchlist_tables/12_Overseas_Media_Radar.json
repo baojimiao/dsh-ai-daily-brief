@@ -1,0 +1,271 @@
+{
+ "sheet_name": "Overseas Media Radar",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "海外检索层级",
+    "媒体/平台",
+    "类型",
+    "信源等级",
+    "每日必检",
+    "三家检索对象",
+    "重点捕捉",
+    "建议查询方式",
+    "使用规则"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "Tier 1 P0",
+    "Reuters",
+    "国际通讯社",
+    "A",
+    "是",
+    "DeepSeek / Moonshot AI(Kimi) / Zhipu AI(Z.ai/GLM)",
+    "公司动作、融资、监管、商业、国际竞争、重大产品事实",
+    "site:reuters.com + entity + date/action；再跑开放搜索",
+    "高价值事实核验核心；三家逐一必查"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "Tier 1 P0",
+    "Bloomberg",
+    "国际财经媒体",
+    "A",
+    "是",
+    "三家",
+    "资本、估值、融资、市场、公司战略、芯片/算力",
+    "site:bloomberg.com + entity + date/action",
+    "付费墙用公开摘要并交叉验证"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "Tier 1 P0",
+    "Financial Times",
+    "国际财经媒体",
+    "A",
+    "是",
+    "三家",
+    "产业、政策、资本、全球化、中国AI竞争",
+    "site:ft.com + entity + date/action",
+    "深度背景与国际叙事高权重"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "Tier 1 P0",
+    "Wall Street Journal",
+    "国际财经媒体",
+    "A",
+    "是",
+    "三家",
+    "公司、商业、政策、资本、国际市场",
+    "site:wsj.com + entity + date/action",
+    "付费墙公开摘要+交叉"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "Tier 1 P0",
+    "The Information",
+    "科技商业媒体",
+    "A",
+    "是",
+    "三家",
+    "公司内幕、融资、人事、合作、产品战略",
+    "site:theinformation.com + entity + date/action",
+    "内部/交易线索高权重，需保留不确定性"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "Tier 2 P0",
+    "TechCrunch",
+    "科技媒体",
+    "A/B",
+    "是",
+    "三家",
+    "产品、融资、开发者、开源、创业竞争",
+    "site:techcrunch.com + entity + model/product",
+    "重要事实回源官方/A源"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "Tier 2 P0",
+    "The Verge",
+    "科技媒体",
+    "A/B",
+    "是",
+    "三家",
+    "产品、平台、政策、用户影响、争议",
+    "site:theverge.com + entity + model/product",
+    "产品与热点角度"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "Tier 2 P0",
+    "WIRED",
+    "科技媒体",
+    "A/B",
+    "是",
+    "三家",
+    "AI技术、社会影响、安全、政策、产品",
+    "site:wired.com + entity + model/product",
+    "趋势/风险角度"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "Tier 2 P0",
+    "MIT Technology Review",
+    "科技媒体",
+    "A/B",
+    "是",
+    "三家",
+    "技术路线、模型能力、政策与长期趋势",
+    "site:technologyreview.com + entity",
+    "高质量分析"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "Tier 2 P0",
+    "VentureBeat",
+    "AI垂直媒体",
+    "B",
+    "是",
+    "三家",
+    "模型、企业AI、Agent、推理、开发者生态",
+    "site:venturebeat.com + entity + benchmark/API",
+    "技术/企业侧发现"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "Tier 2 P1",
+    "Ars Technica / The Register",
+    "科技/IT媒体",
+    "A/B",
+    "是",
+    "三家",
+    "模型实测、开源、企业部署、Infra、争议",
+    "site:arstechnica.com OR site:theregister.com + entity",
+    "工程与开发者角度补充"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "Tier 3 P0",
+    "South China Morning Post",
+    "亚洲/国际媒体",
+    "A/B",
+    "是",
+    "三家",
+    "中国AI公司、海外竞争、政策、资本、国际化",
+    "site:scmp.com + entity",
+    "中国科技海外传播/国际叙事重要"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "Tier 3 P0",
+    "Nikkei Asia",
+    "亚洲财经媒体",
+    "A",
+    "是",
+    "三家",
+    "亚洲商业、芯片/算力、资本、供应链、海外业务",
+    "site:asia.nikkei.com + entity",
+    "亚洲商业视角"
+   ]
+  },
+  {
+   "excel_row": 15,
+   "cells": [
+    "Tier 3 P1",
+    "CNBC / Axios / Rest of World",
+    "国际媒体",
+    "A/B",
+    "是",
+    "三家",
+    "市场、政策、全球化、产品社会影响",
+    "site:domain + entity",
+    "补充跨区域报道"
+   ]
+  },
+  {
+   "excel_row": 16,
+   "cells": [
+    "Community P0",
+    "Hacker News / Reddit LocalLLaMA / Reddit MachineLearning",
+    "海外开发者社区",
+    "C",
+    "是",
+    "三家",
+    "模型实测、API体验、迁移、benchmark争议、口碑",
+    "entity + latest model + review/benchmark/pricing",
+    "只作发现/热点信号，事实需回源"
+   ]
+  },
+  {
+   "excel_row": 17,
+   "cells": [
+    "Ecosystem P0",
+    "Hugging Face / OpenRouter / GitHub / X",
+    "模型生态/社媒",
+    "S/B/C",
+    "是",
+    "三家",
+    "模型上架、热度、价格、API、榜单、开发者讨论",
+    "entity/model + platform search",
+    "官方模型页可作事实源；社媒需区分官方与个人"
+   ]
+  },
+  {
+   "excel_row": 18,
+   "cells": [
+    "Coverage Rule",
+    "三家逐一完成",
+    "覆盖规则",
+    "—",
+    "是",
+    "每个核心主体分别检查所有Tier",
+    "避免只搜到DeepSeek而漏Kimi/智谱",
+    "每家至少1轮定向域名搜索+1轮开放搜索",
+    "无结果记录checked_no_hit；禁止因无中文热度而跳过海外检索"
+   ]
+  },
+  {
+   "excel_row": 19,
+   "cells": [
+    "X KOL P0",
+    "X/Twitter AI KOL Radar",
+    "AI研究者/开发者/产业KOL",
+    "B/C",
+    "是",
+    "全行业；重点交叉DeepSeek/Kimi/智谱/Qwen",
+    "模型/Agent/Coding/开源/Benchmark/推理Infra/争议/开发者迁移/新品预热等高影响帖子",
+    "逐账号时间窗检索 + site:x.com/handle + 关键词；再做AI KOL trending/viral sweep",
+    "发现与热点判断高权重；事实需回源；每个必检KOL单独记录状态"
+   ]
+  }
+ ]
+}

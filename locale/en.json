@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI Daily Brief",
+    "description": "Materializes the daily AI-news workspace, registers the weekday 18:00 schedule, and provides ai_brief_* tools for window, watchlist, HTML build and QA."
+  }
+}

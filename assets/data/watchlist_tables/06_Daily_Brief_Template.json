@@ -1,0 +1,159 @@
+{
+ "sheet_name": "Daily Brief Template",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "Section",
+    "目标",
+    "数量/篇幅",
+    "必填字段",
+    "编辑要求",
+    "是否允许未核实"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "今日摘要",
+    "快速说明今天最重要的技术/资本/商业/监管变化",
+    "默认4条，技术/资本/商业/监管各1条；无重大新增可写“无重大新增”",
+    "维度; 结论; 支撑Event",
+    "每条40–100字；只做事实归纳和影响说明；不得给行动建议",
+    "否"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "四维内部结论（后台）",
+    "保留技术/资本/商业/监管四维判断，供编辑与QA使用",
+    "固定4维，仅后台",
+    "维度; 热度等级; 24h核心变化; impact_significance",
+    "impact_significance只描述影响与意义，不得提出建议；默认不单独进入HTML",
+    "否"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "重点公司雷达",
+    "保留八个一级核心主体的持续监测",
+    "1个表格，固定8行",
+    "主体; 热度等级; 核心驱动事件",
+    "DeepSeek、Kimi、智谱、千问、混元、OpenAI、Anthropic、Google固定同级展示；核心驱动事件只能写窗口内有效事实；无高价值新增时统一只写“无重大新增”，禁止写检索过程、旧闻解释或未达阈值说明",
+    "否"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "全局热点榜",
+    "跨维度快速排序",
+    "TOP10–15",
+    "排名; 热度; 标题; 热点维度; 关联主体",
+    "按heat_score降序；榜单热度与正文热度标签必须一致；不允许中热度事件插入高热度序列",
+    "否"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "技术热点",
+    "判断能力边界、技术路线和技术风险",
+    "按价值，通常3–6条",
+    "热度; 标题; 关联主体; 标签; 日期; 80–160字摘要; URL",
+    "强制覆盖发布、更新、漏洞、故障、API、开源、Benchmark、Agent、Coding、多模态、推理和关键AI Infra；Section内严格按高热度→中热度→低热度排列，同层再按heat_score降序；摘要不得出现检索/编辑过程性说明",
+    "partially_confirmed需限定语"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "资本热点",
+    "判断一级/二级资本变化",
+    "按价值，通常1–5条",
+    "热度; 标题; 市场层级; 关联主体; 日期; 摘要; URL",
+    "一级市场看融资/估值/M&A/IPO；二级市场看市值/股价/财报/Capex/AI收入指引；Section内严格按高→中→低排序；不得给投资建议或过程性说明",
+    "partially_confirmed需限定语"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "商业热点",
+    "判断产品化、客户、合作与竞争关系",
+    "按价值，通常2–6条",
+    "热度; 标题; 关联主体; 标签; 日期; 摘要; URL",
+    "覆盖产品化、定价/订阅、客户/订单、合作/渠道/部署、商业诉讼和竞品冲突；Section内严格按高→中→低排序；不得给行动建议或过程性说明",
+    "partially_confirmed需限定语"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "监管热点",
+    "判断政策与合规边界",
+    "按价值，通常1–5条",
+    "热度; 标题; 关联主体; 标签; 日期; 摘要; URL",
+    "覆盖政策、监管、出口管制、数据/隐私、版权、反垄断、AI安全、调查/处罚/政府执法；Section内严格按高→中→低排序；只解释事实与影响，不写过程性说明",
+    "partially_confirmed需限定语"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "某机构后台监测",
+    "每日强制监测，不形成独立前台板块",
+    "后台不限",
+    "Event; hotspot_dimension; heat_score; verification; URL",
+    "有高价值新增时按技术/资本/商业/监管主维度进入对应Section；无新增不在前台显示任何解释性文字",
+    "允许，需状态"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "后台全行业 Event Pool",
+    "保证采集完整",
+    "内部不限",
+    "Event; entity; hotspot_dimension; secondary_dimension; impact_significance; heat_tier; heat_score; published_at; discovered_stage; source; verification; URL",
+    "八核心、全行业、媒体/社交/KOL/资本/监管均先进入池；published_at与discovered_stage必须记录，便于定位漏检发生在哪个阶段",
+    "允许，需状态"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "Event热点字段",
+    "把新闻变成便于管理层理解的信息",
+    "内部字段",
+    "hotspot_dimension; secondary_dimension; impact_significance; impact_signal; heat_tier",
+    "每个可见Event必须有一个主维度和heat_tier；heat_tier按高/中/低统一生成，必须与正文badge和排序一致；impact_significance只说明影响，不得回答“应该做什么”",
+    "否"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "初审HTML",
+    "热点概览+公司雷达+四维详细事件",
+    "1份HTML",
+    "Header仅展示标题+监测窗口; 今日摘要; 重点公司雷达; 全局热点榜; 技术/资本/商业/监管",
+    "不得新增某机构独立板块、决策建议、内部QA、覆盖审计或检索过程说明；重点公司无新增时只写“无重大新增”",
+    "是，需标记"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "人工审核后终版",
+    "根据用户增删改完成最终交付",
+    "终版HTML + PDF",
+    "*_终版.html; *_终版.pdf",
+    "PDF由终版HTML生成；事件卡片整块避免跨页；渲染检查后交付",
+    "—"
+   ]
+  }
+ ]
+}

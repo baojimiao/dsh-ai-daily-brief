@@ -1,0 +1,201 @@
+{
+ "sheet_name": "X AI KOL Radar",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "层级",
+    "KOL / 扫描项",
+    "X账号/入口",
+    "角色/领域",
+    "每日必检",
+    "重点捕捉",
+    "最少检索动作",
+    "事实使用规则",
+    "覆盖状态"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "P0",
+    "Andrej Karpathy",
+    "@karpathy | https://x.com/karpathy",
+    "LLM、Agent、Coding、模型产品与开发者趋势",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "P0",
+    "Yann LeCun",
+    "@ylecun | https://x.com/ylecun",
+    "模型架构、开源、研究路线、行业争论",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "P0",
+    "François Chollet",
+    "@fchollet | https://x.com/fchollet",
+    "推理、Benchmark、AGI评价、模型能力争论",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "P0",
+    "Jim Fan",
+    "@DrJimFan | https://x.com/DrJimFan",
+    "Agent、具身智能、模型研究、开发者热点",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "P0",
+    "Nathan Lambert",
+    "@natolambert | https://x.com/natolambert",
+    "开源模型、后训练、RL、模型评测与政策讨论",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "P0",
+    "Simon Willison",
+    "@simonw | https://x.com/simonw",
+    "模型/API、工具调用、Coding、开发者生态",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "P0",
+    "Sebastian Raschka",
+    "@rasbt | https://x.com/rasbt",
+    "模型训练、开源、论文、架构与Benchmark",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "P0",
+    "swyx",
+    "@swyx | https://x.com/swyx",
+    "AI工程、Agent、开发工具、创业与开发者趋势",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "P0",
+    "Ethan Mollick",
+    "@emollick | https://x.com/emollick",
+    "AI产品采用、用户行为、教育/企业应用、模型体验",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "P0",
+    "Nat Friedman",
+    "@natfriedman | https://x.com/natfriedman",
+    "AI创业、Coding、开源、模型与开发者趋势",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "P0",
+    "Dylan Patel",
+    "@dylan522p | https://x.com/dylan522p",
+    "AI Infra、GPU、算力、推理成本、产业链",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "P0",
+    "Aravind Srinivas",
+    "@AravSrinivas | https://x.com/AravSrinivas",
+    "AI产品、搜索/Agent、模型生态、行业竞争",
+    "是",
+    "监测窗口内原帖、转帖/引用、热点争论；与DeepSeek/Kimi/智谱/Qwen及重大模型/Agent/Coding/Benchmark/Infra主题交叉",
+    "逐账号检查前一日08:00→当日08:00；必要时site:x.com/handle + 关键词补检",
+    "观点/预测作为热点信号；涉及事实需回源。若为本人对自身工作的一手披露，可作为直接来源但仍优先找正式页面",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "P0",
+    "动态AI KOL热点 Sweep",
+    "X / Latest / Trending",
+    "全AI领域动态发现",
+    "是",
+    "固定名单之外的高互动AI帖子、新模型预热、突然爆发的技术争论和高频引用链",
+    "至少1轮X实时/Latest关键词检索；结合AI/model/agent/coding/open source/benchmark/inference + 当日热点词扩展",
+    "只作为发现与热点判断；新增高价值KOL可进入后续版本的固定Radar",
+    "hit / checked_no_hit / access_limited"
+   ]
+  }
+ ]
+}

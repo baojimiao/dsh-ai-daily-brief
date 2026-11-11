@@ -1,0 +1,889 @@
+{
+ "sheet_name": "Source Strategy",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "优先级",
+    "来源/来源组",
+    "类型",
+    "信源等级",
+    "主要作用",
+    "建议检索方式",
+    "周报用途",
+    "备注"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "Core",
+    "Watchlist 中全部重点公司官网/官方博客",
+    "公司官方",
+    "S",
+    "模型、产品、合作、价格、人事",
+    "逐实体检索",
+    "行业/竞对",
+    "事实确认首选"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "Core",
+    "中国政府网 / 工信部 / 网信办 / 发改委",
+    "政府监管",
+    "S",
+    "AI政策、算力、数据、算法治理",
+    "站内/搜索",
+    "政策监管",
+    "政策事件优先"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "Core",
+    "NIST / European Commission AI",
+    "政府/标准",
+    "S",
+    "AI安全、评测、欧盟监管",
+    "搜索",
+    "政策监管",
+    "海外政策基线"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "Core",
+    "Reuters",
+    "国际媒体",
+    "A",
+    "公司、融资、政策、商业",
+    "站内+搜索",
+    "Executive Brief",
+    "事实核验核心"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "Core",
+    "Bloomberg",
+    "财经媒体",
+    "A",
+    "资本、芯片、公司、市场",
+    "标题/摘要+交叉验证",
+    "Executive Brief",
+    "付费墙场景需交叉"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "Core",
+    "Financial Times",
+    "国际财经媒体",
+    "A",
+    "产业、资本、政策",
+    "搜索",
+    "Executive Brief",
+    "深度背景"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "Core",
+    "The Information",
+    "科技商业媒体",
+    "A",
+    "公司内幕、交易、人事",
+    "搜索+交叉验证",
+    "八卦/暗线",
+    "高价值内幕发现"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "Core",
+    "TechCrunch",
+    "科技媒体",
+    "A/B",
+    "创业、融资、产品",
+    "站内/搜索",
+    "行业动态",
+    "创业公司召回"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "Core",
+    "The Verge",
+    "科技媒体",
+    "A/B",
+    "产品、平台、政策",
+    "站内/搜索",
+    "行业动态",
+    "产品与争议"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "Core",
+    "WIRED",
+    "科技媒体",
+    "A/B",
+    "技术、产品、社会议题",
+    "搜索",
+    "行业趋势",
+    "适合热点角度"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "Core",
+    "CNBC / Axios",
+    "财经/新闻媒体",
+    "A/B",
+    "资本、政策、公司",
+    "搜索",
+    "行业动态",
+    "补充美国市场"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "Core",
+    "VentureBeat",
+    "AI垂直媒体",
+    "B",
+    "企业AI、模型、Infra",
+    "站内/搜索",
+    "行业动态",
+    "产业发现"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "Core",
+    "MIT Technology Review",
+    "科技媒体",
+    "A/B",
+    "AI趋势、政策、技术",
+    "搜索",
+    "趋势判断",
+    "高质量趋势"
+   ]
+  },
+  {
+   "excel_row": 15,
+   "cells": [
+    "Core",
+    "晚点 LatePost",
+    "中文商业科技媒体",
+    "A",
+    "大厂、创业、内幕",
+    "公众号/网页搜索",
+    "竞对/暗线",
+    "中文内幕核心"
+   ]
+  },
+  {
+   "excel_row": 16,
+   "cells": [
+    "Core",
+    "财新",
+    "中文财经媒体",
+    "A",
+    "监管、资本、公司",
+    "标题/摘要+交叉",
+    "政策/资本",
+    "高质量中文核验"
+   ]
+  },
+  {
+   "excel_row": 17,
+   "cells": [
+    "Core",
+    "财联社 / 第一财经",
+    "中文财经媒体",
+    "A/B",
+    "快讯、资本、政策",
+    "搜索",
+    "行业动态",
+    "及时性补充"
+   ]
+  },
+  {
+   "excel_row": 18,
+   "cells": [
+    "Core",
+    "36氪",
+    "中文科技创投媒体",
+    "B",
+    "融资、创业、产品",
+    "站内/公众号",
+    "行业动态",
+    "创业公司发现"
+   ]
+  },
+  {
+   "excel_row": 19,
+   "cells": [
+    "Core",
+    "机器之心",
+    "中文AI垂直",
+    "B",
+    "模型、论文、技术",
+    "网页/公众号",
+    "技术动态",
+    "中文技术发现"
+   ]
+  },
+  {
+   "excel_row": 20,
+   "cells": [
+    "Core",
+    "量子位",
+    "中文AI垂直",
+    "B",
+    "模型、产品、热点",
+    "网页/公众号",
+    "热点",
+    "热点召回"
+   ]
+  },
+  {
+   "excel_row": 21,
+   "cells": [
+    "Core",
+    "极客公园 / 雷峰网 / InfoQ",
+    "中文科技媒体",
+    "B",
+    "产品、人物、工程",
+    "网页/公众号",
+    "行业动态",
+    "补充产品/工程"
+   ]
+  },
+  {
+   "excel_row": 22,
+   "cells": [
+    "Core",
+    "Hugging Face",
+    "模型/开源平台",
+    "S/B",
+    "模型、数据集、榜单",
+    "Trending+实体页",
+    "技术/开源",
+    "模型官方页可作一手源"
+   ]
+  },
+  {
+   "excel_row": 23,
+   "cells": [
+    "Core",
+    "GitHub Trending",
+    "开发者平台",
+    "C",
+    "开源趋势",
+    "Trending",
+    "Discovery",
+    "发现新项目"
+   ]
+  },
+  {
+   "excel_row": 24,
+   "cells": [
+    "Core",
+    "Hacker News",
+    "开发者社区",
+    "C",
+    "热点、口碑、争议",
+    "Top/New/Search",
+    "八卦/争议",
+    "只负责发现"
+   ]
+  },
+  {
+   "excel_row": 25,
+   "cells": [
+    "Core",
+    "Reddit r/MachineLearning",
+    "社区",
+    "C",
+    "研究/技术讨论",
+    "Subreddit/Search",
+    "争议/反馈",
+    "只负责发现"
+   ]
+  },
+  {
+   "excel_row": 26,
+   "cells": [
+    "Core",
+    "Reddit r/LocalLLaMA",
+    "社区",
+    "C",
+    "开源模型、推理反馈",
+    "Subreddit/Search",
+    "模型/Infra",
+    "开发者口碑"
+   ]
+  },
+  {
+   "excel_row": 27,
+   "cells": [
+    "Core",
+    "X",
+    "社交平台",
+    "C",
+    "重点人物、公司、突发",
+    "重点账号+关键词",
+    "八卦/传闻",
+    "重点人物必搜"
+   ]
+  },
+  {
+   "excel_row": 28,
+   "cells": [
+    "Core",
+    "微博",
+    "社交平台",
+    "C",
+    "国内热点、负面、八卦",
+    "热榜+关键词+重点账号",
+    "负面/热点",
+    "高敏主体重点"
+   ]
+  },
+  {
+   "excel_row": 29,
+   "cells": [
+    "Core",
+    "知乎",
+    "社区",
+    "C",
+    "行业争议、技术讨论",
+    "热榜+关键词",
+    "争议",
+    "适合长讨论"
+   ]
+  },
+  {
+   "excel_row": 30,
+   "cells": [
+    "Core",
+    "微信公众号重点名单",
+    "媒体/自媒体聚合",
+    "B/C",
+    "中文AI行业信息",
+    "固定名单+搜一搜",
+    "全模块",
+    "来自用户新增清单"
+   ]
+  },
+  {
+   "excel_row": 31,
+   "cells": [
+    "Core",
+    "Nature / Nature Machine Intelligence / Nature Computational Science",
+    "学术/科学媒体",
+    "S/A",
+    "AI4S、研究热点",
+    "站内/搜索",
+    "AI4S",
+    "用户明确重点"
+   ]
+  },
+  {
+   "excel_row": 32,
+   "cells": [
+    "Core",
+    "Science / PNAS",
+    "学术/科学媒体",
+    "S/A",
+    "科研成果",
+    "站内/搜索",
+    "AI4S",
+    "用户明确重点"
+   ]
+  },
+  {
+   "excel_row": 33,
+   "cells": [
+    "Core",
+    "arXiv / OpenReview",
+    "论文平台",
+    "S",
+    "预印本、顶会论文",
+    "关键词+作者/机构",
+    "技术/科研",
+    "只筛高价值"
+   ]
+  },
+  {
+   "excel_row": 34,
+   "cells": [
+    "Core",
+    "bioRxiv / ChemRxiv",
+    "预印本",
+    "S",
+    "生命科学/化学AI",
+    "关键词检索",
+    "AI4S",
+    "按AI4S主题启用"
+   ]
+  },
+  {
+   "excel_row": 35,
+   "cells": [
+    "Core",
+    "IEEE Spectrum",
+    "科技/工程媒体",
+    "A/B",
+    "AI、芯片、工程",
+    "搜索",
+    "AI Infra",
+    "工程视角"
+   ]
+  },
+  {
+   "excel_row": 36,
+   "cells": [
+    "Core",
+    "Quanta Magazine",
+    "科学媒体",
+    "A/B",
+    "数学、理论、科学AI",
+    "搜索",
+    "AI4S/Math",
+    "高质量科学解释"
+   ]
+  },
+  {
+   "excel_row": 37,
+   "cells": [
+    "Core",
+    "EurekAlert",
+    "科研新闻聚合",
+    "B",
+    "论文/高校新闻发现",
+    "关键词",
+    "Discovery",
+    "需回源论文/机构"
+   ]
+  },
+  {
+   "excel_row": 38,
+   "cells": [
+    "Core",
+    "MIT News / Stanford News / Berkeley AI Research",
+    "高校/实验室",
+    "S/B",
+    "研究、实验室动态",
+    "关键词+栏目",
+    "科研/人才",
+    "机构一手/准一手"
+   ]
+  },
+  {
+   "excel_row": 39,
+   "cells": [
+    "Core",
+    "Google News / 搜索 Discovery Radar",
+    "搜索",
+    "—",
+    "Watchlist 外热点、交叉验证",
+    "多关键词组合",
+    "Discovery",
+    "不能单独作为事实来源"
+   ]
+  },
+  {
+   "excel_row": 40,
+   "cells": [
+    "Core",
+    "港交所上市申请文件",
+    "官方数据库",
+    "S",
+    "港股上市、招股、资本事件",
+    "实体+文件检索",
+    "资本/公司",
+    "用户新增清单"
+   ]
+  },
+  {
+   "excel_row": 41,
+   "cells": [
+    "Core",
+    "DeepSeek / Moonshot(Kimi) / Zhipu(Z.ai/GLM) / MiniMax / ByteDance(Seed/Doubao/Coze) / Alibaba(Qwen) / Baidu(ERNIE) 官方渠道",
+    "国内头部AI官方",
+    "S",
+    "模型、产品、融资、商业化、组织、人事、合作、价格、开源、政策、争议",
+    "逐实体+多别名强制检索",
+    "国内头部AI公司动向",
+    "每周必搜；即使无重大新增也记录已检查"
+   ]
+  },
+  {
+   "excel_row": 42,
+   "cells": [
+    "Output Rule",
+    "相关地址选择：S级原始来源优先",
+    "输出规则",
+    "S优先",
+    "为每个Event选择唯一相关地址",
+    "从该Event全部sources中排序",
+    "所有事件",
+    "若官方/监管/论文原文直接支持核心事实，优先该具体页面"
+   ]
+  },
+  {
+   "excel_row": 43,
+   "cells": [
+    "Output Rule",
+    "相关地址选择：A/B级权威报道次之",
+    "输出规则",
+    "A/B",
+    "官方源未覆盖关键内部信息或无可用原文时，选最权威且最直接的报道",
+    "优先Reuters/Bloomberg/FT/财新/晚点等具体文章",
+    "所有事件",
+    "禁止只给媒体首页、搜索结果页或聚合页"
+   ]
+  },
+  {
+   "excel_row": 44,
+   "cells": [
+    "Output Rule",
+    "传闻/暗线相关地址",
+    "输出规则",
+    "C/D可保留",
+    "未获确认的传闻保留最初可追溯来源",
+    "保留origin URL并显著标注unverified",
+    "传闻/暗线",
+    "内部可保留多源用于核验；正式输出只显示一个“相关地址”"
+   ]
+  },
+  {
+   "excel_row": 45,
+   "cells": [
+    "Daily P0",
+    "DeepSeek / Moonshot(Kimi) / Zhipu(Z.ai/GLM) / Alibaba(Qwen) / Tencent(Hunyuan) / OpenAI / Anthropic / Google(Gemini) 官方与高质量报道",
+    "八个日报一级核心主体",
+    "S/A/B",
+    "八个核心主体的模型、产品、API、价格、开源、Agent、Benchmark、资本、商业化、组织、安全/争议",
+    "逐实体+动作词+多别名；官方/开放搜索/媒体/社区交叉",
+    "顶部总览 + 正文候选",
+    "每天必搜；八个主体在顶部总览同级展示；正文仍按价值聚合"
+   ]
+  },
+  {
+   "excel_row": 46,
+   "cells": [
+    "Daily P0",
+    "机器之心 / 量子位 / 新智元 / AI科技评论 / Datawhale / 财联社AI Daily",
+    "中文AI垂直媒体/公众号/社区",
+    "A/B/C",
+    "模型发布、实测、行业热点、公司动作、开源/论文、资本与产业快讯",
+    "逐账号搜索+核心实体组合",
+    "日报发现/解读",
+    "每日强制巡检；重大事实回到官方、论文或A源核验"
+   ]
+  },
+  {
+   "excel_row": 47,
+   "cells": [
+    "Daily P0",
+    "数字生命卡兹克 / 赛博禅心 / 十字路口",
+    "公众号/KOL/产业观察",
+    "B/C",
+    "观点、争议、产品体验、行业暗线、公司观察",
+    "逐账号搜索+核心实体组合",
+    "热点/观点/暗线",
+    "每日强制巡检；用于发现和判断，不单独支撑高风险事实"
+   ]
+  },
+  {
+   "excel_row": 48,
+   "cells": [
+    "Daily Output",
+    "日报篇幅控制",
+    "编辑规则",
+    "—",
+    "突出高价值变化，避免重复和周报式长篇",
+    "事件总量上限+单条字数限制",
+    "全部模块",
+    "默认8–12个Event；正文约1500–2500汉字；无重大变化时允许更短"
+   ]
+  },
+  {
+   "excel_row": 49,
+   "cells": [
+    "Daily Overseas P0",
+    "Reuters / Bloomberg / Financial Times / Wall Street Journal / The Information",
+    "海外权威/财经媒体",
+    "A",
+    "八个核心主体的融资、人事、监管、资本、战略、国际竞争与重要公司事实",
+    "逐媒体×逐实体英文名强制检索",
+    "八核心国际信号/核验",
+    "每日必检；不得只等媒体自然召回"
+   ]
+  },
+  {
+   "excel_row": 50,
+   "cells": [
+    "Daily Overseas P0",
+    "TechCrunch / The Verge / WIRED / MIT Technology Review / VentureBeat",
+    "海外科技媒体",
+    "A/B",
+    "八个核心主体的模型发布、产品、Agent、开源、开发者生态、技术影响与行业讨论",
+    "逐媒体×逐实体英文名强制检索",
+    "八核心国际技术/产品观察",
+    "每日必检；事实重要时回源官方/A源"
+   ]
+  },
+  {
+   "excel_row": 51,
+   "cells": [
+    "Daily Overseas P0",
+    "SCMP / Nikkei Asia / CNBC / Axios / Ars Technica / The Register",
+    "海外/亚洲补充媒体",
+    "A/B",
+    "中国五个核心主体海外叙事 + 全球三个核心主体国际商业/政策/技术动态",
+    "逐媒体×八核心实体组合",
+    "八核心国际传播/商业/政策观察",
+    "重点捕捉国际竞争与市场信号"
+   ]
+  },
+  {
+   "excel_row": 52,
+   "cells": [
+    "Daily Overseas Discovery",
+    "Hacker News / Reddit LocalLLaMA / Reddit MachineLearning / X / Hugging Face / OpenRouter",
+    "海外社区/模型生态",
+    "B/C",
+    "八个核心主体的开发者实测、模型热度、迁移、榜单、API体验、争议",
+    "实体名+模型名+benchmark/pricing/review组合",
+    "八核心海外热点/早期信号",
+    "只负责发现和热点判断；重大事实需回源"
+   ]
+  },
+  {
+   "excel_row": 53,
+   "cells": [
+    "Daily Social P0/P1",
+    "微博 / 小红书 / 知乎 / Bilibili / 抖音 / 微信视频号 / 即刻",
+    "国内社交/社区",
+    "C（部分B/C）",
+    "中国五个一级核心主体的用户口碑、产品体验、价格争议、模型实测、传播扩散、负面与早期信号",
+    "逐平台×五个中国核心实体别名+产品/模型名+口碑/价格/故障/实测等动作词",
+    "中国五核心国内社交热点",
+    "重大事实不得由C级信源单独确认；访问限制记access_limited"
+   ]
+  },
+  {
+   "excel_row": 54,
+   "cells": [
+    "Coverage Rule",
+    "checked_no_hit / access_limited",
+    "检索覆盖状态",
+    "—",
+    "区分真正无命中与平台访问/索引不完整",
+    "每个平台记录检索状态",
+    "QA/覆盖审计",
+    "公开网页、robots、登录或平台索引限制导致无法完整判断时标记access_limited；不得表述为“平台无相关内容”"
+   ]
+  },
+  {
+   "excel_row": 55,
+   "cells": [
+    "Daily Industry Display",
+    "国内外头部模型公司/模型 + AI Infra/芯片 + 关键平台生态 + 重大资本/M&A + 政策安全 + 企业落地",
+    "大模型与AI行业热点",
+    "S/A/B",
+    "三家之外的高价值AI行业热点",
+    "从Verified Full Event Pool按heat_score与行业影响筛选",
+    "大模型与AI行业热点独立展示区",
+    "允许模型/产品/API/开源/价格/Benchmark/Coding/Agent/多模态/退役迁移，以及直接影响大模型竞争的NVIDIA/AMD算力、Hugging Face/OpenRouter平台、重大融资并购、安全监管与企业落地；禁止泛科技新闻"
+   ]
+  },
+  {
+   "excel_row": 56,
+   "cells": [
+    "Coverage P0",
+    "Source Watchlist 全部具体来源",
+    "来源覆盖",
+    "—",
+    "逐源每日巡检",
+    "来源/域名定向搜索或站内检查",
+    "Stage 1",
+    "状态为启用/候选的具体来源均必检；P级不影响是否检查"
+   ]
+  },
+  {
+   "excel_row": 57,
+   "cells": [
+    "Coverage P0",
+    "Extended Source Pool 全部来源",
+    "扩展来源覆盖",
+    "—",
+    "长尾召回",
+    "逐来源定向搜索；组合来源拆分",
+    "Stage 1",
+    "P2/P3仍每日检查，优先级只影响深度"
+   ]
+  },
+  {
+   "excel_row": 58,
+   "cells": [
+    "Coverage Rule",
+    "Daily Source Coverage Ledger",
+    "审计",
+    "—",
+    "记录每个来源是否实际尝试",
+    "hit / checked_no_hit / access_limited",
+    "QA",
+    "所有必检行必须有状态；空白=未完成"
+   ]
+  },
+  {
+   "excel_row": 59,
+   "cells": [
+    "Coverage Rule",
+    "checked_no_hit",
+    "状态规则",
+    "—",
+    "确认真实无命中",
+    "必须先完成该来源定向检索",
+    "QA",
+    "全网泛搜未召回不能作为checked_no_hit依据"
+   ]
+  },
+  {
+   "excel_row": 60,
+   "cells": [
+    "Coverage Gate",
+    "100% attempted",
+    "交付门禁",
+    "—",
+    "防止选择性检索",
+    "attempted/required=100%",
+    "HTML Builder",
+    "access_limited计为已尝试但需说明；未达100%禁止交付"
+   ]
+  },
+  {
+   "excel_row": 61,
+   "cells": [
+    "Daily Official P0",
+    "DeepSeek官方公众号 / Kimi官方公众号 / 智谱官方公众号 / 千问官方公众号",
+    "四个P0官方公众号",
+    "S",
+    "官方模型、产品、API、价格、开源、服务调整与公告",
+    "逐账号检查监测窗口内全部更新；再与核心主体/行业事件专项交叉",
+    "官方事实核验/相关地址优先源",
+    "每日强制巡检；官方发布优先作为事实核验与related_url；Qwen命中默认进入大模型与AI行业热点候选，若直接影响三家则按强关联规则归属；公众号访问受限时标记access_limited并转查官网/X/微博等官方渠道"
+   ]
+  },
+  {
+   "excel_row": 62,
+   "cells": [
+    "Daily X KOL P0",
+    "X AI KOL Radar + 动态AI KOL热点Sweep",
+    "X/Twitter KOL/研究者/开发者",
+    "B/C",
+    "模型发布前信号、技术观点、Benchmark争论、Agent/Coding/开源/Infra热点、八个一级核心主体国际讨论",
+    "逐KOL账号扫描监测窗口 + 八核心关键词交叉 + 动态热门帖子发现",
+    "Stage 1 / 热点发现",
+    "每日强制；每个KOL单独产生覆盖状态；重要事实需回源"
+   ]
+  },
+  {
+   "excel_row": 63,
+   "cells": [
+    "Discovery P0",
+    "Open Web Hotspot Master Query（中文）",
+    "开放检索",
+    "—",
+    "不受站点清单限制发现突发热点",
+    "自然语言母查询；不加site:",
+    "Stage 0 Discovery",
+    "必须每日执行；输出Open Hotspot Seed Pool"
+   ]
+  },
+  {
+   "excel_row": 64,
+   "cells": [
+    "Discovery P0",
+    "Open Web Hotspot Master Query（English）",
+    "开放检索",
+    "—",
+    "补足海外媒体与独家",
+    "latest AI/LLM news + frontier companies + infra/capital/safety",
+    "Stage 0 Discovery",
+    "至少1轮英语开放搜索"
+   ]
+  },
+  {
+   "excel_row": 65,
+   "cells": [
+    "Daily Global P0",
+    "Core Entity Radar + Global Frontier Radar",
+    "全球/中国核心实体",
+    "S/A/B",
+    "八个一级核心主体同级深搜；Meta/xAI/NVIDIA等其他Frontier继续主动扫描",
+    "八核心逐实体+动作词；其他Frontier按Radar",
+    "顶部总览/行业热点",
+    "八核心固定总览；其他Frontier高价值事件条件进入行业热点"
+   ]
+  },
+  {
+   "excel_row": 66,
+   "cells": [
+    "Daily Industry P0",
+    "AI Infra / Capital / Platform / Policy-Safety Radar",
+    "行业主题",
+    "S/A/B",
+    "补足芯片算力、资本并购、平台生态、政策安全与企业落地",
+    "主题词开放搜索+重点实体扩展",
+    "大模型与AI行业热点",
+    "必须与大模型产业直接相关"
+   ]
+  },
+  {
+   "excel_row": 67,
+   "cells": [
+    "Discovery Rule",
+    "Continuing Heat 48h",
+    "时间窗口补充",
+    "—",
+    "捕捉跨窗口仍在升温事件",
+    "前48h事件 + 当前窗口传播证据",
+    "热点榜/正文",
+    "无当前窗口新增证据不得展示"
+   ]
+  },
+  {
+   "excel_row": 68,
+   "cells": [
+    "Discovery Gate",
+    "Discovery Coverage Ledger + Saturation Recheck",
+    "主题覆盖审计",
+    "—",
+    "防止来源全覆盖但主题仍漏报",
+    "Q01–Q14全部有状态；最终补检",
+    "QA",
+    "两套Ledger均100%，新增高价值Event<3才放行"
+   ]
+  }
+ ]
+}

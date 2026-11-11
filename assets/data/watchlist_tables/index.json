@@ -1,0 +1,173 @@
+{
+  "source_file": "AI热点日报_Master_Watchlist_Daily_V2.9.xlsx",
+  "sha256": "179dbc9f354ec9090a3979d833326902efc6636d522a650aafd8297217102a0e",
+  "sheet_count": 33,
+  "sheets": [
+    {
+      "sheet_name": "Entity Watchlist",
+      "export_file": "01_Entity_Watchlist.json",
+      "nonempty_rows": 43
+    },
+    {
+      "sheet_name": "Source Watchlist",
+      "export_file": "02_Source_Watchlist.json",
+      "nonempty_rows": 83
+    },
+    {
+      "sheet_name": "Source Strategy",
+      "export_file": "03_Source_Strategy.json",
+      "nonempty_rows": 68
+    },
+    {
+      "sheet_name": "Extended Source Pool",
+      "export_file": "04_Extended_Source_Pool.json",
+      "nonempty_rows": 41
+    },
+    {
+      "sheet_name": "Keyword Query Pack",
+      "export_file": "05_Keyword_Query_Pack.json",
+      "nonempty_rows": 42
+    },
+    {
+      "sheet_name": "Daily Brief Template",
+      "export_file": "06_Daily_Brief_Template.json",
+      "nonempty_rows": 14
+    },
+    {
+      "sheet_name": "Daily Runbook",
+      "export_file": "07_Daily_Runbook.json",
+      "nonempty_rows": 16
+    },
+    {
+      "sheet_name": "CN AI Priority Radar",
+      "export_file": "08_CN_AI_Priority_Radar.json",
+      "nonempty_rows": 10
+    },
+    {
+      "sheet_name": "Daily Output Contract",
+      "export_file": "09_Daily_Output_Contract.json",
+      "nonempty_rows": 69
+    },
+    {
+      "sheet_name": "Daily Media Radar",
+      "export_file": "10_Daily_Media_Radar.json",
+      "nonempty_rows": 21
+    },
+    {
+      "sheet_name": "Collection vs Display",
+      "export_file": "11_Collection_vs_Display.json",
+      "nonempty_rows": 17
+    },
+    {
+      "sheet_name": "Overseas Media Radar",
+      "export_file": "12_Overseas_Media_Radar.json",
+      "nonempty_rows": 19
+    },
+    {
+      "sheet_name": "Daily Source Coverage Ledger",
+      "export_file": "13_Daily_Source_Coverage_Ledger.json",
+      "nonempty_rows": 125
+    },
+    {
+      "sheet_name": "V1.7 Execution Update",
+      "export_file": "14_V1_7_Execution_Update.json",
+      "nonempty_rows": 8
+    },
+    {
+      "sheet_name": "V1.8 Execution Update",
+      "export_file": "15_V1_8_Execution_Update.json",
+      "nonempty_rows": 6
+    },
+    {
+      "sheet_name": "V1.9 Execution Update",
+      "export_file": "16_V1_9_Execution_Update.json",
+      "nonempty_rows": 5
+    },
+    {
+      "sheet_name": "X AI KOL Radar",
+      "export_file": "17_X_AI_KOL_Radar.json",
+      "nonempty_rows": 14
+    },
+    {
+      "sheet_name": "V2.0 Execution Update",
+      "export_file": "18_V2_0_Execution_Update.json",
+      "nonempty_rows": 7
+    },
+    {
+      "sheet_name": "Discovery Coverage Ledger",
+      "export_file": "19_Discovery_Coverage_Ledger.json",
+      "nonempty_rows": 20
+    },
+    {
+      "sheet_name": "Global Frontier Radar",
+      "export_file": "20_Global_Frontier_Radar.json",
+      "nonempty_rows": 13
+    },
+    {
+      "sheet_name": "V2.1 Execution Update",
+      "export_file": "21_V2_1_Execution_Update.json",
+      "nonempty_rows": 10
+    },
+    {
+      "sheet_name": "Core Entity Radar",
+      "export_file": "22_Core_Entity_Radar.json",
+      "nonempty_rows": 9
+    },
+    {
+      "sheet_name": "V2.2 Execution Update",
+      "export_file": "23_V2_2_Execution_Update.json",
+      "nonempty_rows": 8
+    },
+    {
+      "sheet_name": "V2.3 Execution Update",
+      "export_file": "24_V2_3_Execution_Update.json",
+      "nonempty_rows": 5
+    },
+    {
+      "sheet_name": "Decision Lens Radar",
+      "export_file": "25_Decision_Lens_Radar.json",
+      "nonempty_rows": 5
+    },
+    {
+      "sheet_name": "Capital Market Radar",
+      "export_file": "26_Capital_Market_Radar.json",
+      "nonempty_rows": 4
+    },
+    {
+      "sheet_name": "V2.4 Execution Update",
+      "export_file": "27_V2_4_Execution_Update.json",
+      "nonempty_rows": 10
+    },
+    {
+      "sheet_name": "V2.5 Execution Update",
+      "export_file": "28_V2_5_Execution_Update.json",
+      "nonempty_rows": 4
+    },
+    {
+      "sheet_name": "V2.6 Execution Update",
+      "export_file": "29_V2_6_Execution_Update.json",
+      "nonempty_rows": 3
+    },
+    {
+      "sheet_name": "V2.7 Execution Update",
+      "export_file": "30_V2_7_Execution_Update.json",
+      "nonempty_rows": 4
+    },
+    {
+      "sheet_name": "Cutoff Freshness Radar",
+      "export_file": "31_Cutoff_Freshness_Radar.json",
+      "nonempty_rows": 9
+    },
+    {
+      "sheet_name": "V2.8 Execution Update",
+      "export_file": "32_V2_8_Execution_Update.json",
+      "nonempty_rows": 7
+    },
+    {
+      "sheet_name": "V2.9 Execution Update",
+      "export_file": "33_V2_9_Execution_Update.json",
+      "nonempty_rows": 7
+    }
+  ],
+  "caution": "此文件为原始XLSX的只读内容展开；执行应逐表实际读取，不得把JSON的存在视为完成检索"
+}

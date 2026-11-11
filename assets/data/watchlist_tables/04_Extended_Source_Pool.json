@@ -1,0 +1,456 @@
+{
+ "sheet_name": "Extended Source Pool",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "来源/平台",
+    "类别",
+    "建议层级",
+    "用途",
+    "默认优先级",
+    "备注"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "Phys.org",
+    "科学新闻",
+    "B",
+    "AI4S/科研发现",
+    "P2",
+    "回源论文/机构"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "New Scientist",
+    "科学媒体",
+    "A/B",
+    "科学与AI趋势",
+    "P2",
+    "部分付费"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "Cell / Neuron",
+    "学术期刊",
+    "S",
+    "生命科学AI",
+    "P2",
+    "按主题检索"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "The Lancet",
+    "学术期刊",
+    "S",
+    "医学AI",
+    "P2",
+    "按医学主题检索"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "Bioinformatics (OUP)",
+    "学术期刊",
+    "S",
+    "生信AI",
+    "P2",
+    "按关键词"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "BMC Bioinformatics",
+    "学术期刊",
+    "S",
+    "生信AI",
+    "P2",
+    "按关键词"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "Fierce Biotech",
+    "产业媒体",
+    "B",
+    "AI+药物/生物技术",
+    "P2",
+    "AI4S补充"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "BioSpace",
+    "产业媒体",
+    "B",
+    "生物医药公司/融资",
+    "P2",
+    "AI4S商业化"
+   ]
+  },
+  {
+   "excel_row": 10,
+   "cells": [
+    "SciTechDaily",
+    "科学新闻",
+    "B",
+    "科研发现",
+    "P3",
+    "需回源"
+   ]
+  },
+  {
+   "excel_row": 11,
+   "cells": [
+    "TechXplore",
+    "科技新闻",
+    "B",
+    "技术/科研发现",
+    "P3",
+    "需回源"
+   ]
+  },
+  {
+   "excel_row": 12,
+   "cells": [
+    "GeekWire",
+    "科技媒体",
+    "B",
+    "美国科技公司",
+    "P3",
+    "地区性补充"
+   ]
+  },
+  {
+   "excel_row": 13,
+   "cells": [
+    "ZDNET AI",
+    "科技媒体",
+    "B",
+    "产品/企业IT",
+    "P3",
+    "产品补充"
+   ]
+  },
+  {
+   "excel_row": 14,
+   "cells": [
+    "The Register",
+    "科技媒体",
+    "B",
+    "基础设施/争议",
+    "P2",
+    "对故障和安全较敏感"
+   ]
+  },
+  {
+   "excel_row": 15,
+   "cells": [
+    "Stack Overflow Blog",
+    "开发者平台",
+    "B/C",
+    "开发者趋势",
+    "P3",
+    "工程补充"
+   ]
+  },
+  {
+   "excel_row": 16,
+   "cells": [
+    "Next Platform",
+    "硬件/Infra媒体",
+    "B",
+    "AI硬件/数据中心",
+    "P2",
+    "某品牌相关"
+   ]
+  },
+  {
+   "excel_row": 17,
+   "cells": [
+    "Tom's Hardware",
+    "硬件媒体",
+    "B",
+    "GPU/芯片",
+    "P2",
+    "硬件补充"
+   ]
+  },
+  {
+   "excel_row": 18,
+   "cells": [
+    "AnandTech",
+    "硬件媒体",
+    "B",
+    "芯片/硬件",
+    "P3",
+    "低频"
+   ]
+  },
+  {
+   "excel_row": 19,
+   "cells": [
+    "ACM / CACM",
+    "学术组织/媒体",
+    "S/B",
+    "计算机科学研究",
+    "P2",
+    "按主题"
+   ]
+  },
+  {
+   "excel_row": 20,
+   "cells": [
+    "JSTOR Daily",
+    "知识媒体",
+    "B",
+    "科学社会议题",
+    "P3",
+    "低频"
+   ]
+  },
+  {
+   "excel_row": 21,
+   "cells": [
+    "Columbia News",
+    "高校新闻",
+    "S/B",
+    "高校研究",
+    "P3",
+    "机构源"
+   ]
+  },
+  {
+   "excel_row": 22,
+   "cells": [
+    "CMU ML Blog",
+    "高校实验室",
+    "S/B",
+    "ML研究",
+    "P2",
+    "研究风向"
+   ]
+  },
+  {
+   "excel_row": 23,
+   "cells": [
+    "Stanford AI Blog",
+    "高校实验室",
+    "S/B",
+    "AI研究",
+    "P2",
+    "研究风向"
+   ]
+  },
+  {
+   "excel_row": 24,
+   "cells": [
+    "MIT CSAIL",
+    "高校实验室",
+    "S/B",
+    "AI研究",
+    "P2",
+    "研究风向"
+   ]
+  },
+  {
+   "excel_row": 25,
+   "cells": [
+    "Mila Blog",
+    "研究机构",
+    "S/B",
+    "AI研究",
+    "P2",
+    "研究风向"
+   ]
+  },
+  {
+   "excel_row": 26,
+   "cells": [
+    "Google Developers / Open Source Blog",
+    "公司技术博客",
+    "S",
+    "开发者/开源",
+    "P2",
+    "产品技术"
+   ]
+  },
+  {
+   "excel_row": 27,
+   "cells": [
+    "GitHub Blog",
+    "公司技术博客",
+    "S/B",
+    "开发者生态",
+    "P2",
+    "代码/Agent"
+   ]
+  },
+  {
+   "excel_row": 28,
+   "cells": [
+    "CB Insights Blog",
+    "行业研究",
+    "B",
+    "创业/融资趋势",
+    "P3",
+    "趋势补充"
+   ]
+  },
+  {
+   "excel_row": 29,
+   "cells": [
+    "Scientific American",
+    "科学媒体",
+    "A/B",
+    "科学社会议题",
+    "P3",
+    "低频"
+   ]
+  },
+  {
+   "excel_row": 30,
+   "cells": [
+    "Business Insider Tech",
+    "商业媒体",
+    "B",
+    "公司/人事/内幕",
+    "P3",
+    "需交叉验证"
+   ]
+  },
+  {
+   "excel_row": 31,
+   "cells": [
+    "Washington Post Technology",
+    "综合媒体",
+    "A",
+    "政策/社会",
+    "P3",
+    "按重大议题"
+   ]
+  },
+  {
+   "excel_row": 32,
+   "cells": [
+    "Solidot",
+    "中文科技社区/媒体",
+    "B/C",
+    "中文技术热点",
+    "P3",
+    "Discovery"
+   ]
+  },
+  {
+   "excel_row": 33,
+   "cells": [
+    "cnBeta",
+    "中文科技媒体",
+    "C/B",
+    "产品/快讯",
+    "P3",
+    "Discovery"
+   ]
+  },
+  {
+   "excel_row": 34,
+   "cells": [
+    "AI Art Weekly",
+    "垂直通讯",
+    "C/B",
+    "AI艺术",
+    "P3",
+    "仅当AI Art成为热点"
+   ]
+  },
+  {
+   "excel_row": 35,
+   "cells": [
+    "Leonardo / Computer Music Journal / Digital Creativity",
+    "学术期刊",
+    "S",
+    "AI Art",
+    "P3",
+    "专题启用"
+   ]
+  },
+  {
+   "excel_row": 36,
+   "cells": [
+    "AIartists.org",
+    "垂直站点",
+    "C/B",
+    "AI艺术生态",
+    "P3",
+    "专题启用"
+   ]
+  },
+  {
+   "excel_row": 37,
+   "cells": [
+    "Brookings",
+    "智库",
+    "A/B",
+    "AI政策",
+    "P2",
+    "政策背景"
+   ]
+  },
+  {
+   "excel_row": 38,
+   "cells": [
+    "McKinsey / BCG 等报告",
+    "咨询机构",
+    "B",
+    "行业趋势",
+    "P3",
+    "不做突发核验"
+   ]
+  },
+  {
+   "excel_row": 39,
+   "cells": [
+    "ARK Invest",
+    "投资研究",
+    "C/B",
+    "资本观点",
+    "P3",
+    "观点类"
+   ]
+  },
+  {
+   "excel_row": 40,
+   "cells": [
+    "AI Topics",
+    "信息聚合",
+    "C",
+    "AI新闻发现",
+    "P3",
+    "Discovery only"
+   ]
+  },
+  {
+   "excel_row": 41,
+   "cells": [
+    "一亩三分地",
+    "社区",
+    "C",
+    "人才、裁员、留学生消息",
+    "P2",
+    "灰色情报；需验证"
+   ]
+  }
+ ]
+}

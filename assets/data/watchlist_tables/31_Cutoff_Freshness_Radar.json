@@ -1,0 +1,114 @@
+{
+ "sheet_name": "Cutoff Freshness Radar",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "Freshness ID",
+    "高时效来源族",
+    "为什么必须尾部复查",
+    "最低动作",
+    "复查时间范围",
+    "通过条件",
+    "当日状态",
+    "复查时间/证据"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "F01",
+    "中国政府/监管/法院最新发布",
+    "政策、司法意见、处罚和监管文件常在白天临近截止时间发布",
+    "直接打开最新发布/政策/新闻列表 + 中文Latest搜索；至少覆盖gov.cn、工信部、网信办、发改委、市场监管总局、最高人民法院及当日相关主管部门",
+    "WINDOW_END前最后6小时",
+    "确认无窗口内高价值新发布，或已纳入Event Pool",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "F02",
+    "八个一级核心主体官方渠道",
+    "模型/API/价格/故障/声明可在截止前突然发布",
+    "逐家复查官网Newsroom/Blog/Changelog/Status/官方X或微博/公众号可访问内容",
+    "WINDOW_END前最后6小时",
+    "8/8主体均完成尾部复查",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "F03",
+    "全球高权重快讯媒体",
+    "突发融资、IPO、并购、诉讼和监管独家可能晚于首次来源巡检出现",
+    "Reuters/Bloomberg/FT/WSJ/The Information等做latest + AI/LLM定向复查",
+    "WINDOW_END前最后6小时",
+    "无新增P0/高热度事件未进入Pool",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "F04",
+    "国内快讯/财经/科技媒体",
+    "国内政策、融资和公司动态常由快讯媒体先发",
+    "新华社/财联社AI Daily/第一财经/36氪/机器之心/量子位/新智元等按最新时间复查",
+    "WINDOW_END前最后6小时",
+    "无新增高价值中文热点遗漏",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "F05",
+    "资本披露与交易所",
+    "正式融资/上市/上市公司重大AI事项可能在尾部披露",
+    "SEC EDGAR/HKEXnews/上交所/深交所及相关公司IR最新披露复查",
+    "WINDOW_END前最后6小时",
+    "无重大AI相关新披露遗漏",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "F06",
+    "X/Twitter 官方与AI KOL",
+    "突发讨论和官方声明可能先于媒体索引",
+    "八核心官方账号 + X AI KOL Radar + AI Trending/Latest复查",
+    "WINDOW_END前最后6小时",
+    "无高互动/高价值新事件未回源核验",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "F07",
+    "模型/开发者生态",
+    "模型上架、权重、API、漏洞和故障常先出现在生态页",
+    "GitHub/Hugging Face/ModelScope/OpenRouter/官方Status最新页复查",
+    "WINDOW_END前最后6小时",
+    "无高价值技术/故障新增遗漏",
+    "hit / checked_no_hit / access_limited"
+   ]
+  },
+  {
+   "excel_row": 9,
+   "cells": [
+    "F08",
+    "独立开放热点复查",
+    "防止固定来源和既有事件池造成锚定",
+    "中文+英文各一轮无site限制Latest查询，完全不引用现有排名作为搜索条件",
+    "WINDOW_END前最后6小时",
+    "0个新P0/高热度事件；中等新增<3",
+    "hit / checked_no_hit / access_limited"
+   ]
+  }
+ ]
+}

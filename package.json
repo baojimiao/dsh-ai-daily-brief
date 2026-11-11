@@ -1,0 +1,43 @@
+{
+  "name": "dsh-ai-daily-brief",
+  "version": "1.0.1",
+  "description": "AI 热点日报：面向 DeepSeek Harness 的即装即用插件。安装后自动落地工作区、注册工作日 18:00 定时任务，并提供 ai_brief_* 工具完成窗口计算、清单读取、HTML 构建与静态质检。",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/**"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baojimiao/dsh-ai-daily-brief.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "ai-news",
+    "daily-brief",
+    "scheduler",
+    "cordis",
+    "plugin"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+ "sheet_name": "V2.2 Execution Update",
+ "rows": [
+  {
+   "excel_row": 1,
+   "cells": [
+    "更新项",
+    "V2.2规则",
+    "影响范围",
+    "执行说明"
+   ]
+  },
+  {
+   "excel_row": 2,
+   "cells": [
+    "八个一级核心主体",
+    "DeepSeek、Kimi、智谱、千问、混元/Hunyuan、OpenAI、Anthropic、Google/Gemini同等级",
+    "采集/总览/检索",
+    "全部每日强制深搜；不得因正文无独立Section而降低优先级"
+   ]
+  },
+  {
+   "excel_row": 3,
+   "cells": [
+    "顶部总览扩容",
+    "总览固定显示8个核心主体 + 大模型与AI行业热点，共9行",
+    "HTML/Chief Editor",
+    "每行给热度等级与核心驱动事件；无高价值新增可显示—/无重大新增"
+   ]
+  },
+  {
+   "excel_row": 4,
+   "cells": [
+    "正文结构保持精简",
+    "DeepSeek/Kimi/智谱仍有独立Section；其余5个核心主体高价值事件进入行业热点",
+    "HTML正文",
+    "版式聚合不代表监测优先级差异；同一Event只展示一次"
+   ]
+  },
+  {
+   "excel_row": 5,
+   "cells": [
+    "中国核心升级",
+    "Qwen与Hunyuan从二级/补充升级为D-P0一级核心",
+    "CN AI Priority Radar",
+    "国内媒体、社交、官方、海外英文媒体、X/开发者均强制深搜"
+   ]
+  },
+  {
+   "excel_row": 6,
+   "cells": [
+    "全球核心升级",
+    "OpenAI、Anthropic、Google/Gemini从Global Frontier高优先升级为一级核心",
+    "Global Frontier Radar",
+    "逐实体深搜并固定进入总览；Meta/xAI/NVIDIA等继续主动扫描但非固定总览"
+   ]
+  },
+  {
+   "excel_row": 7,
+   "cells": [
+    "X/KOL交叉升级",
+    "X AI KOL热点必须与八个核心主体交叉",
+    "X AI KOL Radar/Keyword Pack",
+    "捕捉评价、Benchmark、迁移、价格、API、开源与争议"
+   ]
+  },
+  {
+   "excel_row": 8,
+   "cells": [
+    "加载规则",
+    "新增Core Entity Radar作为八个核心主体统一配置",
+    "加载/QA",
+    "加载Prompt必须检查该Sheet并完整列出八个主体"
+   ]
+  }
+ ]
+}
