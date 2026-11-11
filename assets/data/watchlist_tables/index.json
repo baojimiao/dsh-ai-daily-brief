@@ -1,6 +1,6 @@
 {
   "source_file": "AI热点日报_Master_Watchlist_Daily_V2.9.xlsx",
-  "sha256": "179dbc9f354ec9090a3979d833326902efc6636d522a650aafd8297217102a0e",
+  "sha256": "d86ee628140eae1344bdfe15bae6b0fe5ad1c7043f9e935f42d91447ab78edae",
   "sheet_count": 33,
   "sheets": [
     {
@@ -111,7 +111,7 @@
     {
       "sheet_name": "Core Entity Radar",
       "export_file": "22_Core_Entity_Radar.json",
-      "nonempty_rows": 9
+      "nonempty_rows": 10
     },
     {
       "sheet_name": "V2.2 Execution Update",

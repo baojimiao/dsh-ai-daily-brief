@@ -226,7 +226,7 @@ V2.8 在 V2.7 的 Open Discovery First、双 Coverage、八核心、四维热点
 以下来源在主巡检完成后，必须在 Freshness Guard 阶段再次直接检查最新发布页 / Timeline / Changelog / Status：
 
 - 中国政府、监管机关、法院最新发布；
-- 八个一级核心主体官方 Newsroom / Blog / Changelog / Status / 官方社交；
+- 九个一级核心主体官方 Newsroom / Blog / Changelog / Status / 官方社交；
 - Reuters / Bloomberg / FT / WSJ / The Information 等高权重快讯源；
 - 新华社、财联社 AI Daily、第一财经、36氪、机器之心、量子位、新智元等国内高时效来源；
 - SEC EDGAR / HKEXnews / 上交所 / 深交所及公司 IR；
@@ -345,7 +345,7 @@ V2.7 解决两个执行偏差，优先级高于本文所有旧版本遗留表述
 V2.7 只调整 HTML Header 的前台呈现，不削弱任何后台检索、覆盖、KOL、核心主体或热点维度规则。
 
 1. HTML 标题下方只允许显示：`监测窗口：{{WINDOW_START}} — {{WINDOW_END}}（北京时间，UTC+8）`。
-2. Header 中不得再展示“决策视角：技术 / 资本 / 商业 / 监管”“八大核心主体强制监测”“开放热点发现”“全来源覆盖”“X/Twitter KOL增强”等执行说明。
+2. Header 中不得再展示“决策视角：技术 / 资本 / 商业 / 监管”“九大核心主体强制监测”“开放热点发现”“全来源覆盖”“X/Twitter KOL增强”等执行说明。
 3. 上述规则仍必须在后台完整执行，只是不进入前台 Header。
 4. 其他 V2.5 前台结构保持不变：今日摘要 → 重点公司雷达 → 全局热点榜 → 技术热点 → 资本热点 → 商业热点 → 监管热点 。
 
@@ -373,7 +373,7 @@ V2.4 的第一目标不是罗列更多新闻，而是帮助管理层在 3–5 �
 
 因此，V2.4 将前台编排从“公司 Section 优先”改为“四维热点优先”。
 
-**八个一级核心主体仍然保持完全同等级、每日强制深搜，但前台下沉为“重点公司雷达”；详细 Event 统一按技术 / 资本 / 商业 / 监管四个主维度唯一归属。**
+**九个一级核心主体仍然保持完全同等级、每日强制深搜，但前台下沉为“重点公司雷达”；详细 Event 统一按技术 / 资本 / 商业 / 监管四个主维度唯一归属。**
 
 同一 Event 只能详细展示一次。
 
@@ -385,18 +385,19 @@ V2.4 的第一目标不是罗列更多新闻，而是帮助管理层在 3–5 �
 
 ---
 
-# 2. 八个一级核心主体
+# 2. 九个一级核心主体
 
-以下八个主体为每日同等级 Core P0：
+以下九个主体为每日同等级 Core P0：
 
 1. DeepSeek / 深度求索
 2. Moonshot AI / 月之暗面 / Kimi
 3. Zhipu AI / 智谱 / Z.ai / GLM
 4. 千问
 5. Tencent / 腾讯混元 / Hunyuan
-6. OpenAI / ChatGPT / GPT
-7. Anthropic / Claude
-8. Google / Google DeepMind / Gemini
+6. 百度 / Baidu / 文心 / ERNIE
+7. OpenAI / ChatGPT / GPT
+8. Anthropic / Claude
+9. Google / Google DeepMind / Gemini
 
 ## 千问命名规则
 
@@ -414,7 +415,7 @@ V2.4 的第一目标不是罗列更多新闻，而是帮助管理层在 3–5 �
 - X/Twitter / Reddit / Hacker News / 开发者生态搜索；
 - 技术 / 资本 / 商业 / 监管四维动作词组合搜索。
 
-中国五个核心主体还必须检查国内媒体、13 个强制公众号/官号及国内社交平台；OpenAI / Anthropic / Google 还需检查中文媒体和国内传播。
+中国六个核心主体还必须检查国内媒体、13 个强制公众号/官号及国内社交平台；OpenAI / Anthropic / Google 还需检查中文媒体和国内传播。
 
 ---
 
@@ -550,7 +551,7 @@ V2.4 的第一目标不是罗列更多新闻，而是帮助管理层在 3–5 �
 
 开放热点母查询必须覆盖：
 
-- 八个一级核心主体；
+- 九个一级核心主体；
 - Meta / xAI / NVIDIA / Microsoft / AWS / Mistral / Hugging Face 等 Frontier / 生态主体；
 - 技术 / 资本 / 商业 / 监管四维；
 - AI Infra / 芯片；
@@ -630,7 +631,7 @@ Source Coverage 必须达到 100%。
 必须读取并完整执行 `Cutoff Freshness Radar`：
 
 - F01 中国政府 / 监管 / 法院最新发布；
-- F02 八个一级核心主体官方渠道；
+- F02 九个一级核心主体官方渠道；
 - F03 全球高权重快讯媒体；
 - F04 国内快讯 / 财经 / 科技媒体；
 - F05 资本披露与交易所；
@@ -690,7 +691,7 @@ KOL 内容主要用于发现与热点判断；除当事人对自身工作的直�
 
 # 8. 海外媒体与社区
 
-八个一级核心主体均必须执行国际媒体 / 开发者生态专项。
+九个一级核心主体均必须执行国际媒体 / 开发者生态专项。
 
 Tier 1：Reuters / Bloomberg / Financial Times / Wall Street Journal / The Information
 
@@ -710,7 +711,7 @@ Tier 3：SCMP / Nikkei Asia / CNBC / Axios / Rest of World
 
 # 9. 国内社交平台
 
-对中国五个一级核心主体以及 某机构 每日检查：
+对中国六个一级核心主体以及 某机构 每日检查：
 
 - 微博
 - 小红书
@@ -956,7 +957,7 @@ HTML Event Card 必须保留完整 URL。交付 HTML 源码本身也不得包含
 - [ ] 高时效来源完成二次 Direct Latest Recheck
 - [ ] Q18 Pre-delivery Late-Breaking Sweep 已完成
 - [ ] Q19 Omission Challenge 已完成；无新的高价值遗漏
-- [ ] 八个一级核心主体全部完成四维深搜
+- [ ] 九个一级核心主体全部完成四维深搜
 - [ ] 13 个公众号/官号全部巡检
 - [ ] X AI KOL Radar 全部固定账号完成
 - [ ] 动态 X KOL Sweep 已完成
@@ -992,7 +993,7 @@ HTML Event Card 必须保留完整 URL。交付 HTML 源码本身也不得包含
 
 - [ ] 今日摘要已生成
 - [ ] 四维内部结论已完成，但未单独展示四维决策总览
-- [ ] 八个一级核心主体均进入重点公司雷达
+- [ ] 九个一级核心主体均进入重点公司雷达
 - [ ] TOP10–15 全局热点榜已生成
 - [ ] 技术 / 资本 / 商业 / 监管四个详细 Section 已生成
 - [ ] 重点公司雷达无新增主体只写“无重大新增”，没有旧闻/召回/阈值解释

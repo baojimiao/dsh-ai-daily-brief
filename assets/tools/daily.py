@@ -20,6 +20,7 @@ CORE = [
  ('GLM', '智谱 GLM', ('智谱','glm','z.ai','zhipu')),
  ('QWEN', '千问', ('千问','qwen','通义千问')),
  ('HUNYUAN', '腾讯混元 Hunyuan', ('腾讯混元','hunyuan','混元')),
+  ('BAIDU', '百度', ('百度','baidu','文心','文心一言','ERNIE')),
  ('OPENAI', 'OpenAI', ('openai','chatgpt','gpt-')),
  ('ANTHROPIC', 'Anthropic', ('anthropic','claude')),
  ('GOOGLE', 'Google / Gemini', ('google','gemini','deepmind')),
